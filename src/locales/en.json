@@ -1,0 +1,1704 @@
+{
+  "seo": {
+    "siteTitle": "Halal Food Authority",
+    "siteDescription": "Official Halal Food Authority - Worldwide Halal Certification and Standards",
+    "defaultKeywords": "halal, certification, halal food, muslim, halal standards, HFA",
+    "breadcrumb": {
+      "home": "Home",
+      "about": "About",
+      "certification": "Certification",
+      "procedure": "Procedure",
+      "termination": "Termination",
+      "fee-policy": "Fee Policy",
+      "complaints-committee": "Complaints Committee",
+      "provisions-for-the-use-of-hfa-logo": "HFA Logo Provisions",
+      "hfa-impartiality-policy": "Impartiality Policy",
+      "hfa-quality-policy": "Quality Policy",
+      "hfa-corporate-and-financial-governance": "Corporate Governance",
+      "hfa-complaints-appeals-procedure": "Complaints & Appeals",
+      "halal-food-sampling-analysis-policy": "Food Sampling",
+      "faqs": "FAQs",
+      "contact": "Contact",
+      "events": "Events",
+      "hfa-planning-2025": "HFA Planning 2025",
+      "hfa-webinar-2020": "Webinar 2020",
+      "ulemah-meeting-jan-2019": "Ulemah Meeting 2019",
+      "hhic2019": "HHIC 2019",
+      "hhic2018": "HHIC 2018",
+      "hhic2017": "HHIC 2017",
+      "hhic2016": "HHIC 2016",
+      "hhic2015": "HHIC 2015",
+      "muslimlife2016": "Muslim Expo 2016",
+      "find-more-halal-food-authourity": "Find More",
+      "food-and-beverages": "Food & Beverages",
+      "cosmetics": "Cosmetics",
+      "pharmaceuticals": "Pharmaceuticals",
+      "ingredients": "Ingredients",
+      "additives-aromas": "Additives & Aromas",
+      "packaging-materials": "Packaging Materials",
+      "uk-parliament-debate-on-banning-non-stun-slaughter-on-9th-may-hfa-perspective": "UK Parliament Debate",
+      "our-clients": "Our Clients",
+      "exporting-your-products-to-indonesia": "Export to Indonesia",
+      "our-events": "Events"
+    },
+    
+    "home": {
+      "title": "Halal Food Authority | UK's Leading Halal Certification Body",
+      "description": "Halal Food Authority (HFA) is the UK's leading internationally recognised halal certification body, certifying food, beverages, cosmetics, pharmaceuticals, ingredients, and packaging worldwide.",
+      "keywords": "Halal Food Authority, HFA, halal certification UK, halal certificate, halal food certification, halal cosmetics, halal pharmaceuticals, halal audit, global halal standards"
+    },
+    
+    "about": {
+      "title": "About Us",
+      "description": "Learn about Halal Food Authority's mission, vision, history and global halal certification leadership",
+      "keywords": "about halal authority, our mission, halal certification history, HFA about"
+    },
+    
+    "certificationProcedure": {
+      "title": "Halal Certification Procedure",
+      "description": "Step-by-step guide to obtaining Halal Food Authority certification for your products",
+      "keywords": "halal certification process, apply for halal certificate, certification steps"
+    },
+    
+    "terminationProcedure": {
+      "title": "Certification Termination Procedure",
+      "description": "Understanding the termination process for Halal Food Authority certification",
+      "keywords": "certification termination, halal certificate termination, stop certification"
+    },
+    
+    "feePolicy": {
+      "title": "HFA Fee Policy",
+      "description": "Complete fee structure and payment policy for Halal Food Authority certification services",
+      "keywords": "halal certification fees, HFA pricing, certification costs"
+    },
+    
+    "complaintsCommittee": {
+      "title": "Complaints Committee",
+      "description": "Halal Food Authority complaints committee process and procedures",
+      "keywords": "halal complaints, HFA grievance, certification complaints"
+    },
+    
+    "hfaLogoProvisions": {
+      "title": "Provisions for Use of HFA Logo",
+      "description": "Guidelines and provisions for using Halal Food Authority logo on certified products",
+      "keywords": "HFA logo usage, halal logo guidelines, certified logo use"
+    },
+    
+    "impartialityPolicy": {
+      "title": "HFA Impartiality Policy",
+      "description": "Halal Food Authority's commitment to impartiality in certification processes",
+      "keywords": "impartiality policy, unbiased certification, fair halal certification"
+    },
+    
+    "qualityPolicy": {
+      "title": "HFA Quality Policy",
+      "description": "Quality assurance and standards policy for Halal Food Authority certification",
+      "keywords": "quality policy, halal quality standards, certification quality"
+    },
+    
+    "corporateGovernance": {
+      "title": "HFA Corporate and Financial Governance",
+      "description": "Corporate governance and financial policies of Halal Food Authority",
+      "keywords": "corporate governance, financial policy, HFA management"
+    },
+    
+    "complaintsAppeals": {
+      "title": "Complaints and Appeals Procedure",
+      "description": "Official procedure for filing complaints and appeals with Halal Food Authority",
+      "keywords": "complaints procedure, appeals process, HFA grievances"
+    },
+    
+    "foodSampling": {
+      "title": "Halal Food Sampling and Analysis Policy",
+      "description": "Policy for sampling and analysis of food products for halal certification",
+      "keywords": "food sampling, halal analysis, product testing policy"
+    },
+    
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to common questions about Halal Food Authority and halal certification",
+      "keywords": "halal FAQ, certification questions, HFA frequently asked questions"
+    },
+    
+    "contact": {
+      "title": "Contact Us",
+      "description": "Contact Halal Food Authority for certification inquiries, support, and information",
+      "keywords": "contact HFA, halal certification inquiry, get in touch"
+    },
+    
+    "eventPlanning2025": {
+      "title": "HFA Event Planning 2025",
+      "description": "Upcoming events and planning schedule for Halal Food Authority in 2025",
+      "keywords": "HFA events 2025, halal events, upcoming conferences"
+    },
+    
+    "webinar2020": {
+      "title": "HFA Webinar 2020",
+      "description": "Recordings and information from Halal Food Authority's 2020 webinar series",
+      "keywords": "HFA webinar, online halal seminar, 2020 webinar recordings"
+    },
+    
+    "ulemahMeeting2019": {
+      "title": "Ulemah Meeting January 2019",
+      "description": "Highlights and outcomes from Halal Food Authority's Ulemah meeting in January 2019",
+      "keywords": "Ulemah meeting, halal scholars conference, January 2019 meeting"
+    },
+    
+    "hhic2019": {
+      "title": "HHIC 2019 - Halal Food International Conference",
+      "description": "Complete coverage of Halal Food International Conference 2019 organized by HFA",
+      "keywords": "HHIC 2019, halal international conference, global halal event"
+    },
+    
+    "hhic2018": {
+      "title": "HHIC 2018 - Halal Food International Conference",
+      "description": "Highlights from Halal Food International Conference 2018 by Halal Food Authority",
+      "keywords": "HHIC 2018, halal conference, international halal event"
+    },
+    
+    "hhic2017": {
+      "title": "HHIC 2017 - Halal Food International Conference",
+      "description": "Recap of Halal Food International Conference 2017 organized by HFA",
+      "keywords": "HHIC 2017, halal food conference, global halal summit"
+    },
+    
+    "hhic2016": {
+      "title": "HHIC 2016 - Halal Food International Conference",
+      "description": "Coverage of Halal Food International Conference 2016 by Halal Food Authority",
+      "keywords": "HHIC 2016, halal international conference, halal food summit"
+    },
+    
+    "hhic2015": {
+      "title": "HHIC 2015 - Halal Food International Conference",
+      "description": "First Halal Food International Conference 2015 organized by HFA",
+      "keywords": "HHIC 2015, inaugural halal conference, first HFA conference"
+    },
+    
+    "muslimExpo": {
+      "title": "Muslim Lifestyle Expo 2016",
+      "description": "Halal Food Authority participation in Muslim Lifestyle Expo 2016 at London Olympia",
+      "keywords": "Muslim Lifestyle Expo 2016, London halal event, HFA exhibition, MLE 2016"
+    },
+    
+    "findMore": {
+      "title": "Find More About Halal Food Authority",
+      "description": "Additional resources and information about Halal Food Authority services",
+      "keywords": "more about HFA, additional resources, halal authority information"
+    },
+    
+    "foodBeverages": {
+      "title": "Food and Beverages Halal Certification",
+      "description": "Halal certification services for food and beverage products by HFA",
+      "keywords": "halal food certification, beverage halal, food products certification"
+    },
+    
+    "cosmetics": {
+      "title": "Cosmetics Halal Certification",
+      "description": "Halal certification for cosmetic products by Halal Food Authority",
+      "keywords": "halal cosmetics, cosmetic certification, halal beauty products"
+    },
+    
+    "pharmaceuticals": {
+      "title": "Pharmaceuticals Halal Certification",
+      "description": "Halal certification services for pharmaceutical products by HFA",
+      "keywords": "halal pharmaceuticals, medicine certification, halal medical products"
+    },
+    
+    "ingredients": {
+      "title": "Ingredients Halal Certification",
+      "description": "Halal certification for food and product ingredients by Halal Food Authority",
+      "keywords": "halal ingredients, raw materials certification, ingredient halal"
+    },
+    
+    "additivesAromas": {
+      "title": "Additives and Aromas Halal Certification",
+      "description": "Halal certification for food additives and aromas by HFA",
+      "keywords": "halal additives, aroma certification, food additives halal"
+    },
+    
+    "packaging": {
+      "title": "Packaging Materials Halal Certification",
+      "description": "Halal certification for packaging materials by Halal Food Authority",
+      "keywords": "halal packaging, packaging certification, food packaging halal"
+    },
+    
+    "ukParliamentDebate": {
+      "title": "UK Parliament Debate on Non-Stun Slaughter",
+      "description": "HFA perspective on UK Parliament debate about banning non-stun slaughter on 9th May",
+      "keywords": "UK parliament debate, non-stun slaughter, halal slaughter debate"
+    },
+    
+    "ourClients": {
+      "title": "Our Clients",
+      "description": "List of companies and organizations certified by Halal Food Authority",
+      "keywords": "HFA clients, certified companies, halal certified businesses"
+    },
+    
+    "exportIndonesia": {
+      "title": "Exporting Your Products to Indonesia",
+      "description": "Guide to exporting halal certified products to Indonesia with HFA certification",
+      "keywords": "export to Indonesia, halal export, Indonesia market certification"
+    },
+    
+    "eventsList": {
+      "title": "Our Events",
+      "description": "Complete list of events, conferences and seminars organized by Halal Food Authority",
+      "keywords": "HFA events, halal conferences, upcoming seminars"
+    }
+  },
+  "home" : {
+    "nav": {
+      "home": "Home",
+      "about": "About us",
+      "certification": "Certification",
+      "policies": "Policies",
+      "events": "Our Events",
+      "faqs": "FAQs",
+      "contact": "Contact",
+      "signin": "Sign in / Sign up"
+    },
+    "certification": {
+      "procedure": "Hfa Certification Procedure",
+      "apply": "Apply for Halal Certification/Renewal",
+      "termination": "Procedure for Termination and Suspension"
+    },
+    "policies": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "standards": "Halal Standards",
+      "feePolicy": "Fee Policy",
+      "complaintsCommittee": "HFA Complaints Committee",
+      "logoUseProvisions": "Provisions for the use of HFA Logo",
+      "impartialityPolicy": "HFA Impartiality Policy",
+      "qualityPolicy": "HFA Quality Policy",
+      "corporateGovernance": "HFA Corporate and Financial Governance",
+      "complaintsAppealsProcedure": "HFA Complaints & Appeals Procedure",
+      "samplingAnalysisPolicy": "Halal Food Sampling & Analysis Policy"
+    },
+    "events": {
+      "planning2025": "HFA Planning 2025",
+      "webinar2020": "HFA Webinar 2020",
+      "ulemah2019": "Ulemah Meeting JAN 2019"
+    },
+    "hero": {
+      "title": "Get Halal Certified",
+      "description": "Discover untapped markets and expand across borders, ensuring that your products comply with halal standards. Attract a larger customer base, build trust in your brand, and boost your revenue. Partner with HFA to secure a reliable & authentic halal certification.",
+      "apply": "Apply Now",
+      "findMore": "Find More",
+      "stats": {
+        "clients": {
+          "number": "1000+",
+          "text": "Clients across the globe trust our halal certification services."
+        },
+        "products": {
+          "number": "40000+",
+          "text": "Products certified to ensure comprehensive halal compliance."
+        },
+        "certificates": {
+          "number": "70000+",
+          "text": "Certificates issued worldwide for halal compliance."
+        },
+        "recognition": {
+          "number": "250+",
+          "text": "Globally recognized for excellence in halal certification."
+        }
+      }
+    },
+    "about": {
+      "title": "What is Halal Certification ?",
+      "p1": "Religious compliance is a key factor for Muslim consumers. The consumption of halal products is a religious obligation for Muslims, and Halal certification ensures that these products conform to the dietary laws outlined in the Quran and Hadith.",
+      "p2": "Halal certification is a thorough procedure that verifies whether a product, facility, or service complies with Islamic dietary laws and practices. This certification is usually issued by a recognized halal certification body after rigorous assessments. The primary aim of halal certification is to provide Muslim consumers with confidence and assurance that the products they choose to buy and consume meet the strict requirements of halal guidelines ensuring their trust in the authenticity and purity of the products they use."
+    },
+    "services": {
+      "title": "Our Services",
+      "intro": "Our services include verifying compliance, conducting product audits, reviewing documentation, and providing continuous support to ensure products meet Islamic dietary regulations and industry standards.",
+      "audit": {
+        "title": "Audits & Evaluation",
+        "text": "Our team of skilled technical and sharia auditors conduct audits at production sites to ensure adherence to Islamic dietary regulations set out in our Halal Standards."
+      },
+      "products": {
+        "title": "Products Evaluation",
+        "text": "Our team of expert food technologists carefully reviews product      ingredients to guarantee they comply with halal consumption standards."
+      },
+      "export": {
+        "title": "Export Certification",
+        "text": "The halal export certificate serves as a proof that items being sent internationally meet the halal requirements set out according to our Halal standards."
+      },
+      "group": {
+        "title": "Group Certification",
+        "text": "We offer group certifications for businesses with multiple sites,               ideal for those within a specific supply chain, industry cluster,               or geographical area."
+      },
+      "inspection": {
+        "title": "Inspections",
+        "text": "Regular inspections are carried out to verify that production adheres               to the Halal standard and meets the requirements outlined in the               halal certification process."
+      }
+    },
+    "manual": {
+      "title": "Halal Manual",
+      "description": "To assist you in obtaining halal certification in accordance with international standards, We          have developed Halal manuals that define the requirements for obtaining halal certification.          These manuals provide vital information about the certification process and criteria. They are          exclusively available for our clients and can be obtained by submitting a request.",
+      "cta": "REQUEST NOW"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Answers to Your Halal Certification Questions.",
+      "categories": {
+        "general": "General Queries:",
+        "corporate": "Corporate Queries:"
+      },
+      "questions": {
+        "whatIsHalal": "What is Halal?",
+        "mechanicalSlaughtering": "What is mechanical slaughtering and does HFA accept it?",
+        "stunningAllowed": "Does Halal Food Authority allow stunning of birds and animals?",
+        "eNumbers": "What are E Numbers?",
+        "eNumbersImportance": "What are Importance of E Numbers?",
+        "whyCertificationRequired": "Why halal certification is required?",
+        "certificationCost": "How much does Halal certification cost?",
+        "timeFrame": "What is the time frame for completing the certification process?",
+        "qualifiedTeam": "Do we have a qualified team to carry out the job?",
+        "middleEastAcceptance": "Is our certificate acceptable in the Middle East?"
+      },
+      "answers": {
+        "whatIsHalal": "“Halal” refers to what is permissible under Islamic law, including dietary laws, ethical considerations, and business practices. This encompasses lawful food preparation, humane methods of slaughtering animals, and adherence to Islamic principles throughout the entire process.",
+        "mechanicalSlaughtering": "Mechanical slaughtering uses automated machinery for efficiency but is not accepted by HFA. We require hand-slaughtering by qualified Muslim slaughtermen to ensure compliance.",
+        "stunningAllowed": "Yes, but with strict conditions. HFA prohibits captive bolt and percussion stunning. We allow controlled electric stunning with minimal amperage, verified by a veterinary surgeon, for poultry and ovine meat.",
+        "eNumbers": "E Numbers are codes for food additives used in Europe. They ensure additives meet rigorous EU standards and regulations, covering colors (E100-E199), preservatives (E200-E299), antioxidants (E300-E399), and more.",
+        "eNumbersImportance": "E Numbers are crucial for halal certification as they identify the source and composition of food additives, which can be animal-derived, synthetic, or plant-based. Ensuring these additives meet Islamic dietary laws is essential for halal certification. Key factors include the source of additives, potential processing aids, contamination risks, and alcohol content. Reliable certification bodies assess these factors to confirm compliance with halal standards.",
+        "whyCertificationRequired": "Halal certification ensures that products meet Islamic dietary laws and boosts consumer trust by confirming adherence to halal guidelines. It helps businesses access the growing market of Muslim consumers and promotes transparency and traceability.",
+        "certificationCost": "The cost of halal certification varies based on factors such as the number of products, production site location, and intended market. For a precise estimate, submit an application, and we will provide a customized quote. As a non-profit, our goal is to support businesses in the halal market.",
+        "timeFrame": "The certification process typically takes 4 to 6 weeks, depending on the promptness of document submission. For urgent cases, we offer expedited processing options.",
+        "qualifiedTeam": "Yes, we have a qualified team of food technologists, auditors, Islamic scholars, inspectors, and slaughtermen. We hold accreditations from leading halal organizations and offer a comprehensive manual to guide businesses in halal assurance.",
+        "middleEastAcceptance": "Yes, our certificate is accepted in the Middle East. We are accredited by EIAC (UAE), HAK (Turkiye), BPJPH (Indonesia), Jakim (Malaysia), and recognized by SFDA (Saudi Arabia) and SASO. We also have mutual recognition with other international bodies."
+      },
+      "readMore": "Read More"
+    },
+    "reference": {
+      "title": "HFA Standard's Reference",
+      "standards": [
+        "OIC/SMIIC 1 General Requirements for Halal Food",
+        "OIC/SMIIC 24 General Requirements for Food Additives and Other Added Chemicals to Halal Food",
+        "MS 1500 Malaysian Standard on Halal Food",
+        "Malaysian Protocol for Halal Meat Production",
+        "MS 2565 Halal Packaging- General Guidelines",
+        "GSO 2055-1 Halal products - Part one: General Requirements for Halal Food",
+        "UAE.S 993 Animal Slaughtering Requirements According to Islamic Rules",
+        "GSO 2538 The maximum limits for residues of ethyl alcohol (ethanol) in food",
+        "UAE.S 192 Additives Permitted for Use in Food Stuffs",
+        "SNI 99004:2021 General Requirements of Halal Food",
+        "SNI 99001:2016 Halal Assurance System",
+        "SNI ISO/IEC 17065:2012 Requirements for bodies certifying products, processes and services",
+        "Decree of Minister of Religious Affairs of Republic of Indonesia Number 748 of 2021 concerning Products Type Must Be Halal Certified",
+        "Regulation of Government of the Republic of Indonesia Number 39 of 2021 concerning Implementation Law of the Republic of Indonesia Number 33 of 2014 concerning Halal Product Assurance."
+      ],
+      "complexStandard": "Decree of Head of Halal Product Assurance Organizing Agency Number 20 of 2023 concerning Amendments...",
+      "findOutMore": "Find out more!",
+      "readMore": "Read More"
+    },
+    "news": {
+      "title": "Recent News",
+      "newsItems": [
+        {
+          "id": 1,
+          "title": "Unlock Opportunities For Growth And Innovation",
+          "excerpt": "Explore the halal industry and unlock exciting opportunities! Whether it's food production, cosmetics, pharmaceuticals, or logistics, the halal sector offers diverse avenues for business expansion and innovation."
+        },
+        {
+          "id": 2,
+          "title": "UK Parliament Debate On Banning Non-Stun Slaughter On 9th May – HFA Perspective",
+          "excerpt": "A recent Early Day Motion (EDM 1394) was tabled in the UK Parliament calling for a ban on non-stun slaughter. HFA provides insights on this important debate affecting the halal meat industry."
+        },
+        {
+          "id": 3,
+          "title": "Exporting Your Products To Indonesia",
+          "excerpt": "Halal certification will be mandatory for nearly all food and beverage products entering Indonesia starting 2024. Learn how to prepare your products for this important market requirement."
+        }
+      ],
+      "readMore": "READ MORE"
+    },
+    "footer": {
+      "branding": {
+        "tagline": "Accredited Halal Certification Ensuring Worldwide Trust And Compliance"
+      },
+      "quickLinks": "Quick Links",
+      "importantLinks": "Important Links",
+      "contactUs": "Contact Us",
+      "links": {
+        "home": "Home",
+        "about": "About Us",
+        "faq": "FAQ",
+        "contact": "Contact",
+        "apply": "Apply For Certification",
+        "events": "Our Events",
+        "feePolicy": "Fee Policy",
+        "qualityPolicy": "HFA Quality Policy",
+        "procedure": "Certification Procedure",
+        "terms": "Terms And Conditions",
+        "privacy": "Privacy Policy"
+      },
+      "contact": {
+        "address": "Unit 15, Linen House, 253 Kilburn Lane, Queen's Park London, W10 4BQ United Kingdom",
+        "phone": "Phone: +44(0)2084467127",
+        "email": "Email: Info@Halalfoodauthority.Com"
+      },
+      "copyright": "© {{year}} Copyright Halal Food Authority. All Rights Reserved",
+      "social": {
+        "facebook": "Facebook",
+        "twitter": "Twitter",
+        "instagram": "Instagram",
+        "linkedin": "LinkedIn"
+      }
+    }
+  },
+  "about": {
+    "pageTitle": "About Us",
+    "sections": {
+      "whoWeAre": {
+        "title": "Who we are",
+        "content": "Since 1994, the Halal Food Authority (HFA) has been a leading provider of comprehensive halal certification and auditing services for both food and non-food producers. Committed to maintaining the highest halal standards, we conduct rigorous monitoring of processes, thorough ingredient evaluations, and precise halal labelling. Accredited by prominent international halal organisations, we guarantee that your products meet global recognition and compliance standards."
+      },
+      "ourMission": {
+        "title": "Our Mission",
+        "content": "At HFA, our mission is to ensure the highest standards of halal compliance worldwide. Since 1994, we have been dedicated to certifying and auditing food and non-food products to meet strict halal guidelines. We strive to provide consumers with confidence in authentic halal products and support producers in maintaining their integrity. Our goal is to contribute to the global growth of halal markets, making halal products accessible, trusted, and respected everywhere."
+      },
+      "appointment": {
+        "title": "Make an appointment today!",
+        "content": "Whether you're looking to produce halal products for the local market or plan to export globally, our expert team is ready to offer the best advice tailored to your unique needs and requirements. Get in touch with us, and we'll be delighted to assist you!",
+        "button": "CONTACT NOW"
+      }
+    },
+    "images": {
+      "mosque": "Mosque at sunset",
+      "halal": "Halal certification image"
+    },
+    "stats": {
+      "title": "Numbers Speak For Themselves!",
+      "statistics": [
+        {
+          "target": 1000,
+          "label": "Clients Worldwide"
+        },
+        {
+          "target": 70000,
+          "label": "Certified Products"
+        },
+        {
+          "target": 10000,
+          "label": "Certificates issued"
+        }
+      ]
+    },
+    "departments": {
+      "title": "Our Departmental Structure",
+      "subtitle": "Learn About the Team at HFA",
+      "items": [
+        { "title": "Quality Assurance", "desc": "Vetting Initial Application", "type": "primary" },
+        { "title": "Sharia Committee", "desc": "Review & Approve Certification", "type": "primary" },
+        { "title": "Auditing", "desc": "Manage the Site Audits", "type": "primary" },
+        { "title": "Food Technology", "desc": "Approve ingredients/Products", "type": "primary" },
+        { "title": "Training", "desc": "Conduct Halal Training", "type": "secondary" },
+        { "title": "Supervision", "desc": "Site Supervisions", "type": "secondary" },
+        { "title": "Admin", "desc": "Office Operations", "type": "secondary" },
+        { "title": "Finance", "desc": "Financial Management of company and clients", "type": "secondary" },
+        { "title": "IT", "desc": "Manages IT operations of HFA", "type": "tertiary" },
+        { "title": "Customer Service", "desc": "Customer Satisfaction Excellence", "type": "tertiary" },
+        { "title": "Board of Trustees", "desc": "Governance and Oversight", "type": "tertiary" },
+        { "title": "Impartiality Committee", "desc": "Ensures fairness and unbiased decisions", "type": "tertiary" }
+      ]
+    },
+    "team": {
+      "title": "Our Team",
+      "boardOfUlemah": "Board of Ulemah",
+      "teamMembers": [
+        {
+          "name": "Dr Abdul Matin",
+          "role": "Chairman",
+          "bio": "Having acquired the highest professional qualifications in Finance, Accounting and Administration in the UK as Chartered Management Accountant and Chartered Company Secretary and Administrator. Dr Khan also formed education and training institutions in the UK and have been Principal and Director of four colleges specialising in Higher Education for over 15 years. Dr Khan has been involved with the HFA since its inception as one of the founding members of the Board of Trustees and currently working very closely with the Chief Executive in the decision making process of HFA."
+        },
+        {
+          "name": "Dr Ghayasuddin Siddiqui",
+          "role": "Trustee",
+          "bio": "Dr Ghayasuddin Siddiqui, a PhD in Chemistry is a well-known activist, campaigner, writer and expert on Muslim political thought. Dr Siddiqui has promoted dialogue and engagement across all barriers: religious, social, cultural and political; and was the founding chairman of the Halal Food Authority."
+        },
+        {
+          "name": "Mr Ahmed Latif",
+          "role": "Trustee",
+          "bio": "Mr Ahmed Latif is presently CEO of A & M International Limited, which is a metal trading company and part of AMIDT Group of Dubai. Mr Latif Graduated in Commerce in 1963 from Karachi University and secured First Class First Position and was also awarded Gold Medal for his academic achievements. Mr Latif is also a member of Lions Club and spends great deal of his time in charitable work."
+        },
+        {
+          "name": "Dr Amir Masoom",
+          "role": "CEO",
+          "bio": "Dr Amir Masoom has been working as the Halal Food Authority since 2013 and having served as Lead Technical Auditor within the HFA over the years. In March 2019, he took over the role of Interim CEO and then confirmed as Chief Executive in September 2019 leading the vision of the company since then. Amir got veterinary qualification and a master's degree in Food Safety and control from London South Bank University. Amir has also completed BRC, ISO 22000 and 9001 Lead Auditor qualifications. Since Amir inception, HFA have successfully launched HFA portal and KFC portal."
+        },
+        {
+          "name": "Dr Imtiaz Hussain",
+          "role": "Food Technology Manager",
+          "bio": "Dr Hussain is an experienced Technical professional & Food Scientist with a demonstrated history of working in the food processing industry. He is skilled in Training Development, Auditing, BRCGS, IFS, SALSA, Quality Management systems, and HACCP. TACCP and VACCP. In addition to his strong professional skills, he has a Ph.D. Degree in Food Science & Technology studies along with other specialized courses. Furthermore, he has 20 years of experience in the food processing sectors like dairy, bakery, juices, beverages, meat, and supplements as a technical and quality manager. During his Ph.D., published research work in well-renowned journals like food chemistry and food bioprocess technology."
+        },
+        {
+          "name": "Akbar Hussain",
+          "role": "Admin Manager",
+          "bio": "Details coming soon..."
+        },
+        {
+          "name": "Hifza Ibrahim",
+          "role": "Quality Manager",
+          "bio": "Hifza started working at HFA in 2016. Prior to joining HFA, Hifza has been involved with the halal industry since 2010. She has published articles in international journals during her tenure at the Halal Products Research Institute. As a certified lead auditor, Hifza has also been involved with halal auditing in the Asian countries. Hifza's expertise and knowledge has been put to good use in managing the HFA clients. Whilst at the HFA Hifza has undertaken GSO 2055-2, HACCP and Food Safety training thus has been able to play a key role in managing particularly the GSO/UAE scheme certification."
+        },
+        {
+          "name": "Enas al Qatarneh",
+          "role": "Audit Manager",
+          "bio": "Enas graduated from the University of Jordan in nutrition and food technology (Bsc) in the year 2002. She started her career as a quality engineer in the same year, and continued working in the field since. She joined Jordan standards and metrology organisation in 2009 and worked in the certification department as a lead auditor on ISO9001, ISO17065 and ISO 22000. Then in 2015 she joined the accreditation unit and started working as a lead assessor on several standards including ISO17025, 17065, 17021 and as a halal lead assessor performing audits inside and outside Jordan. Enas recently joined HFA in 2019 as a Technical Auditor & Food Technologist, and is looking forward to benefit HFA and Islam."
+        },
+        {
+          "name": "Rashid Abbasi",
+          "role": "Customer Service Manager",
+          "bio": "Rashid Abbasi joined the HFA team in Aug 2019 as a Liaison officer. He has been associated with retail food industry for over a decade and worked from front line worker to a senior management role. He has done his master's degree in marketing from London Metropolitan University and completed many other industry-related qualifications such as food safety, health & safety, retail law and CIPD. He is currently working as Customer Service Manager."
+        }
+      ],
+      "ulemah": [
+        {
+          "name": "Mufti Abdul Kadir Barkatullah",
+          "role": "Ulema",
+          "bio": "Mufti is a prominent Islamic Sharia law expert with background in social, Muslim Community work, economics and finance. He was trained extensively in Islamic and modern education systems in India and the UK. Mufti has contributed to British Muslim community as an Imam, Lecturer, Shariah Judge, Developer of Islamic Law information databases, anchor of community televisions, media commentator, Shariah advisor of Islamic banks and funds in Europe and Asia. Other membership includes that of Shariah supervisory panels and Halal accreditation board."
+        },
+        {
+          "name": "Dr Abdul Wahab",
+          "role": "Ulema",
+          "bio": "Dr Abdul Wahhab holds a PhD in Arabic from University of London. He was previously the Head of Religious Education in a state school and a lecturer in Arabic and Islamic studies. Dr Abdul Wahab conducts monthly Tafsir ul Qur'an circle. To date, he has translated numerous scripts including 'Al-insaf fi bayan sabab al-ikhtilaf of Shah Wali Allah al-Dihlawi and 'Abqariyya Muhammad salla Allah alaihey wa sallam' of Abbas Mahmud al-Aqqad. Dr Abdul Wahhab has recently authored a book named 'Amthal ul Hadith'."
+        },
+        {
+          "name": "Shaykh Abu Sayed Ansarey",
+          "role": "Ulema",
+          "bio": "Abu Sayed Ansarey is a television presenter on Channel S (UK based) and is known for presenting Islamic and charity shows. His LIVE TV show-Islam Essentials and Hidayah are hugely popular question and answer programmes throughout the world. He is also a member of the Ulamaa Board of Halal Food Authority (HFA). He graduated in different subjects, English Literature, Islamic Studies and Law. He then completed post graduation degree in Da'wah from Makkah Al Mukarramah, Kingdom of Saudi Arabia."
+        },
+        {
+          "name": "Sardar Ahmed Qadri",
+          "role": "Ulema",
+          "bio": "Mufti is a prominent Islamic Sharia law expert with background in social, Muslim Community work, economics and finance. He was trained extensively in Islamic and modern education systems in India and the UK. Mufti has contributed to British Muslim community as an Imam, Lecturer, Shariah Judge, Developer of Islamic Law information databases, anchor of community televisions, media commentator, Shariah advisor of Islamic banks and funds in Europe and Asia. Other membership includes that of Shariah supervisory panels and Halal accreditation board."
+        },
+        {
+          "name": "Abu Yusha",
+          "role": "Ulema",
+          "bio": "Mufti Abu Yusha is a qualified Pharmacist having completed his undergraduate and postgraduate studies at King's College University of London. He has studied Islamic sciences with various scholars and has been under the direction of renowned experts in Islamic Law. He is the Head Imam at Stockport Muslim Foundation, where he also is the Head of Islamic Affairs and Education. Combining both technical and religious knowledge, Mufti's contribution to the HFA is instrumental in addressing many modern issues that the Halal Industry faces."
+        }
+      ]
+    }
+  },
+  "certificationProcedure": {
+    "pageTitle": "HFA Certification Procedure",
+    "sections": {
+      "flowchart": {
+        "title": "Certification Flowchart",
+        "description": "A comprehensive visual guide that outlines each step of the halal certification process, providing clarity and insight into the entire journey to ensure compliance with halal standards."
+      },
+      "uaeScheme": {
+        "title": "Certification Procedure for UAE Halal Scheme in compliance with UAE2055-2"
+      }
+    },
+    "flowchart": {
+      "flowchart2": {
+        "steps": {
+          "receiptApplication": "Receipt of an application form",
+          "certificationProposal": "Certification proposal submitted by HFA",
+          "acceptanceProposal": "Acceptance of certification proposal by applicant",
+          "issuanceInvoice": "Issuance of an invoice for deposit and settlement",
+          "submissionProduct": "Submission of product approval forms and related documents",
+          "approvalProducts": "Approval of finished products in scope",
+          "removalUnapproved": "Removal of unapproved product(s) from the scope",
+          "auditScheduled": "Audit is scheduled",
+          "auditConducted": "Audit is conducted",
+          "issuanceAuditInvoice": "Issuance of audit invoice",
+          "receiptDocumentation": "Receipt of all required documentation",
+          "implementationCorrective": "Implementation of corrective actions (if any)",
+          "conclusionAudit": "Conclusion of successful audit",
+          "certificationCommittee": "Certification Committee Decision",
+          "certificationAgreement": "Certification agreement signed and exchanged",
+          "certificationInvoice": "Certification invoice issued",
+          "halalCertificate": "Halal certificate issued",
+          "refundIssued": "Refund issued if due"
+        },
+        "decisions": {
+          "no": "NO",
+          "applicationRefused": "Application refused",
+          "reAuditRefused": "Re-Audit / Application refused"
+        }
+      },
+      "flowchart1": {
+        "steps": {
+          "receiptApplication": "Receipt of an application form",
+          "certificationProposal": "Certification proposal submitted by HFA",
+          "acceptanceProposal": "Acceptance of certification proposal by applicant",
+          "issuanceInvoice": "Issuance of an invoice for deposit and settlement",
+          "documentationReview": "Documentation review",
+          "stage1Audit": "Stage 1 audit",
+          "stage2Audit": "Stage 2 audit",
+          "halalCertificationCommittee": "Halal certification committee decision",
+          "certificationAgreement": "Certification agreement signed and exchanged",
+          "finalCertificationInvoice": "Final certification invoice issued",
+          "halalCertificate": "Halal certificate issued (3 years validity)",
+          "surveillanceAuditYear1": "Surveillance Audit (Year 1)",
+          "nonConformancesClosed": "Non-conformances closed out (if any)",
+          "surveillanceAuditYear2": "Surveillance Audit (Year 2)",
+          "submitRenewal": "Submit a recertification or renewal application six (6) months prior to expiry",
+          "renewalAudit": "Renewal audit (Year 3)"
+        },
+        "decisions": {
+          "unsuccessful": "Unsuccessful",
+          "critical": "Critical",
+          "nonCritical": "Non-Critical",
+          "refused": "Refused",
+          "removalUnapproved": "Removal of unapproved product(s) from the scope / refer to causes of non-conformances"
+        },
+        "notice": "Certificate will be suspended or cancelled at any time when the certified organization is found to contravene the approved halal standard and related requirements."
+      }
+    },
+    "certificationCTA": {
+      "title": "Let's Initiate Your HFA Certification Process Today",
+      "description": "If you are interested in becoming HFA certified, please kindly complete our non-obligatory online application form to obtain further details and our certification proposal. Submission of an application form and initial screening by the HFA is free of charge.",
+      "applyButton": "APPLY FOR NEW CERTIFICATION"
+    }
+  },
+  "terminationProcedure": {
+    "pageTitle": "Procedure for Termination, Reduction, Suspension or Withdrawal of Certification",
+    "sections": {
+      "mainTitle": "Certification Termination and Adjustment Procedure:",
+      "introduction": "HFA sets out the following procedures when it is decided that a company's certification needs to cease.",
+      "suspension": {
+        "title": "Suspension",
+        "content": "HFA reserves the contractual right to suspend a company's certification as a result of a critical/major non-conformance(s) in the company's system is identified at the audit where no immediate corrective action is possible and/or feasible. HFA Certification Committee usually concludes the suspension decision immediately or within two to three working days after the date of identification of breach or non-conformance. Such a conclusion is communicated to the respective company in writing, setting out the suspension reasons. The certification remains suspended until the respective company implements corrective action(s) or removes the cause(s) of suspension. A re-audit is required to verify the corrective actions leading to conformance with the Halal Certification Requirements and procedures. The company is not permitted to carry out any Halal production during the period of suspension, and HFA Certification mark shall not be depicted on any product(s) that was(were) approved by the HFA prior to suspension."
+      },
+      "termination": {
+        "title": "Termination",
+        "intro": "HFA reserves the contractual right to terminate the certification agreement of the company if the management believes that",
+        "reasons": [
+          "Pork is handled or introduced on-site without prior consent and approved segregation. the company is in breach of the material term(s) of the agreement.",
+          "The severity of a non-conformance is sufficient to warrant termination with immediate etc.;",
+          "The company is unlikely to conform to certification requirements, and proposed corrective actions are unacceptable or invalid.",
+          "The suspension is believed to be an inadequate remedy to mitigate the risks of on-conformance. Termination is notified to the respective company by the HFA management in writing, setting out the reasons. Companies subject to termination are required to return their original Halal certificate to the HFA together with any marketing and packaging materials unless they are disposed off."
+        ],
+        "additional": "HFA also removes the company's name and details from its list of approved Halal manufacturers/suppliers from all media. The certification committee shall conclude termination decisions in their scheduled meeting. Information on the termination of certification must also be sent out via social media, i.e., Facebook, Twitter, and HFA website."
+      },
+      "notice": {
+        "title": "Notice and time frame",
+        "content": "Certification agreement generally stipulates that written notice is served to either party to execute termination three months prior to taking its effect. Where the cause of termination is justifiable as such, HFA also reserves the contractual right to revoke the agreement and withdraw the Halal certificate without prior notice accepting no liability, financially or otherwise on its part."
+      },
+      "appeals": {
+        "title": "Appeals",
+        "content": "Companies are entitled to appeal against HFA's decision to terminate the certification agreement and Halal certificate withdrawal. Such complaints or appeals shall be processed in line with HFA's complaints procedure. Such procedure shall also be made available by the HFA upon request and can also be viewed and downloaded from the HFA website."
+      },
+      "acceptance": {
+        "title": "HFA Acceptance and Mutual Recognition in The World by Different Certification and Accreditation Bodies. Clarification on IHAF and SMIIC",
+        "membershipTitle": "Membership:",
+        "membershipContent1": "The HFA as a certification body cannot be a member of International Halal Accreditation Forum (IHAF) or Standards and Metrology Institute for the Islamic Countries (SMIIC) since both of these organizations are established as an independent, non-government network of accreditation bodies, therefore membership of IHAF and/or SMIIC is not relevant for HFA as a halal certification body.",
+        "membershipContent2": "However, HFA's accreditation body, Emirates International Accreditation Centre (EIAC), is a member of IHAF. SMIIC is an independent body that develops standards for the Organisation of Islamic Cooperation (OIC). HFA's current accreditation with EIAC allows the HFA to certify companies under the SMIIC standard.",
+        "organizationsTitle": "The following organizations also accept the HFA:",
+        "organizationsList1": [
+          "Department of Islamic Development Malaysia (JAKIM)",
+          "The Emirates Standardization & Metrology Authority (ESMA), accredited by Emirates",
+          "International Accreditation Centre (EIAC)",
+          "Ministry of Climate Change and Environment (MOCCAE)",
+          "Korea Food & Drug Administration (KFDA) – South Korea"
+        ],
+        "recognitionTitle": "HFA is recognized and accepted by the following certification bodies in the world:",
+        "recognitionNote": "The above is not an exhaustive list, and the HFA's emblems are both recognized & accepted globally.",
+        "recognitionList": [
+          "Department of Islamic Development Malaysia (JAKIM)",
+          "The Emirates Standardization & Metrology Authority (ESMA), accredited by Emirates",
+          "International Accreditation Centre (EIAC)",
+          "Ministry of Climate Change and Environment (MOCCAE)",
+          "Korea Food & Drug Administration (KFDA) – South Korea",
+          "Majelis Ulama Indonesia (MUI) – Indonesia",
+          "Majlis – Ugama Islamia Singapura (MUIS) – Singapore",
+          "GIMDES Helal Serti_ası Alan Firmalar – Turkey",
+          "Jamiat Ulama-e-Maharashtra (JUM) – India",
+          "Halal Accreditation Council (HAC) – Sri Lanka",
+          "Central Islamic Committee of Thailand (CICOT) – Thailand",
+          "National Independent Halal Trust (NIHT) – South Africa",
+          "Islamic Food and Nutrition Council of America (IFANCA) – USA",
+          "Halal Food Council of Europe (HFCE) – Belgium",
+          "Halal Quality Control (HQC) – The Netherlands",
+          "Halal Control GmbH – Germany",
+          "Halal Australia – Australia"
+        ]
+      }
+    }
+  },
+  "feePolicy": {
+    "pageTitle": "Fee Policy",
+    "sections": {
+      "mainTitle": "Understanding Halal Certification Costs and Factors to Consider",
+      "intro": "The total cost of halal certification is made up of an audit fee and an annual certification fee.",
+      "schemes": {
+        "title": "HFA provides two certification schemes:",
+        "items": [
+          "HFA Annual Scheme – 1-year certification, ongoing contract",
+          "GSO/SMIIC Scheme – 3-year certification, ongoing contract"
+        ]
+      },
+      "factors": {
+        "title": "The total cost of halal certification depends on the following factors:",
+        "items": [
+          "Your industry sector",
+          "How many manufacturing sites",
+          "How many product variety you have",
+          "How many full-time employees you have"
+        ]
+      },
+      "details": {
+        "size": "The size and complexity of your business is the main factor. For example, large organisations may have multiple sites which require an audit visit, therefore increasing the cost of certification over small businesses that only operate from one location.",
+        "requirements": "Bear in mind there is a specific requirement that may add additional costs when looking for halal certification, such as the need for export certificate to GCC market and the meat category will require supervision to ensure continuous compliance."
+      },
+      "contact": {
+        "button": "Contact Us"
+      }
+    }
+  },
+  "complaintsCommittee": {
+    "pageTitle": "HFA Complaints Committee",
+    "sections": {
+      "mainTitle": "Procedure for Handling Complaints at HFA",
+      "intro": "HFA have successfully formed its independent Complaints Committee. The members of the committee have been vested with the following authorities and tasks:",
+      "responsibilities": [
+        "To work in accordance with the HFA Complaints Procedure;",
+        "To carry out an initial screening of the Complaint(s) that the HFA management passes onto the Committee to deal with;",
+        "To advise the HFA management if the Complaint(s) in question can be dealt with remotely by the review of documentation and available evidence through electronic means (including but not limited to) telephone discussions, conference calls or email exchange;",
+        "To advise the HFA management if a formal hearing is required for the Complaint(s) in question; in this instance, a formal hearing shall be arranged and scheduled by the Committee members in the presence of HFA management representative at either HFA office or any other venue agreed and accepted by the HFA management and Committee members;",
+        "To deliberate on the subject matter and facts of the Complaint(s) received and to execute the formal hearing considering all the information that the HFA management had taken into account in arriving at the decision or action against which the complaint has been lodged;",
+        "To conduct a review, at least annually, of the HFA Complaints Procedure and policy and submit a compliance report for the HFA management for its records;",
+        "To attend the committee meeting if required for the purposes of clause 4 above at the HFA offices. The date of such meeting will be proposed by the CEO at least four weeks in advance and the availability/unavailability to attend shall be confirmed by the members in writing within five working days of the date of proposal;",
+        "To review, process and conclude the complaint either by way of internal deliberations or by formal hearing in no later than 28 days of the receipt of the complaint;",
+        "To write up a conclusion in the form of a brief report providing details of complaints, brief facts and conclusion and/or determination enabling HFA management to complete its complaint procedure within the stipulated timeframe of sixty days. Such report shall be produced jointly by the committee and signed off by the Chair of the Committee;",
+        "To conduct or assign any other relevant tasks or duties in enhancing the level of procedural compliance in dealing with grievance or complaints at the HFA."
+      ],
+      "conclusion": "Effective governance requires robust mechanisms for handling grievances. The formation of HFA's independent Complaints Committee marks a pivotal step towards ensuring transparency and procedural integrity."
+    }
+  },
+  "provisionForUseOfHfaLogo": {
+    "pageTitle": "Authorized Uses of the HFA Logo",
+    "sections": {
+      "mainTitle": "Provisions for the use of HFA Logo",
+      "intro1": "The HFA Logo is a cognitive property, and a registered Trademark whose rights have been owned by Halal Food Authority Limited (HFA).",
+      "intro2": "The HFA Logo can only be used by prior contractual arrangements by:",
+      "provisions": [
+        "Organizations which have contractually been accorded Halal Certification either for a product or the site or both; the HFA logo may be used on all communication tools of an organization such as letterheads, compliment slips, business cards, marketing materials, videos, websites, advertising, exhibition graphics, electronic media, and company vehicles only if the full range of products manufactured at all sites of the organization have been contractually authenticated and validated for halal status by the HFA. HFA logo can only be depicted on the packaging of halal products approved by HFA if the full product range has not been certified.",
+        "Third-Party Certification Bodies and approved agencies either in the UK or abroad.",
+        "Media and advertising channels with expressed permission for such use."
+      ]
+    }
+  },
+  "hfaImpartialityPolicy": {
+    "pageTitle": "HFA Impartiality Policy",
+    "content": {
+      "paragraph1": "The Halal Food Authority (HFA) is committed to observing and maintaining our impartiality policy in all of our audits.",
+      "paragraph2": "HFA auditors are always asked to reveal and disclose any potential compromises of impartiality and potential conflicts of interest regarding any of our clients/businesses that we deal with.",
+      "paragraph3": "HFA trustees and staff members have no personal connections with and to the companies that we certify, neither do they have any commercial or financial interests in our certificated entities.",
+      "paragraph4": "All records of our financial and corporate dealings with our clients are black and white, and such records are also available to inspect our impartiality committee."
+    },
+    "contact": {
+      "button": "CONTACT FOR DETAILS"
+    }
+  },
+  "hfaQualityPolicy": {
+    "pageTitle": "HFA Quality Policy",
+    "content": {
+      "paragraph1": "HFA ensures consistency, accuracy, and a high customer service level without a compromise on due diligence and quality parameters. Due to constant developments in the food industry, complex supply chain, dynamic global halal regulations, and evolving consumers' expectations, HFA is committed to achieving enhanced competence of its personnel involved in halal auditing, evaluation, communication, and effective decision making.",
+      "paragraph2": "HFA management aims to provide the required resources and skills to satisfy its stakeholders' expectations, including but not limited to entities that recognize the certification and activities of the HFA, accreditation bodies, and regulatory authorities. Notwithstanding the size of HFA operations, its locations, global presence, recognition, and accreditation, the Quality Management System of the HFA remains enforced and implemented and is constantly monitored by the HFA's senior management.",
+      "paragraph3": "Investing in its people and their qualifications and development is an additional pledge from our board. HFA's recruitment process performs the required checks to maintain the integrity and the quality of the workforce.",
+      "paragraph4": "HFA believes in leading a positive and constructive change, and it is always open to innovation that could add to its quality standards, personnel development, and customer service. HFA intends to become a worldwide market leader in providing the most trusted, robust, and highly compliant halal certification worldwide while developing and producing the best halal auditors and halal technologists/scientists and educating the generation on not only halal consumption but on halal as a lifestyle!"
+    },
+    "contact": {
+      "button": "CONTACT FOR DETAILS"
+    }
+  },
+  "corporateFinanceGovernance": {
+    "pageTitle": "HFA Corporate and Financial Governance",
+    "content": {
+      "paragraph1": "Halal Food Authority (HFA) would like to shed more light on our corporate and financial governance to ensure the industry and consumers that we do not dispense any of our finances to untoward activities or bodies.",
+      "paragraph2": "As a company serving the Muslim community and the halal industry for twenty-five years, we are a body that works tirelessly to facilitate, support, and enhance halal trade globally, especially to UK/EU exporters. Our integrity is of the utmost importance to us.",
+      "financialIncome": {
+        "title": "Financial Income",
+        "paragraph": "A team of voluntary trustees governs the HFA, and we receive no foreign aid, nor do we distribute our generated funds in any way (internally OR externally). The HFA shall have an independent budget financed from the following resources:",
+        "items": [
+          "The subscription and fees charged by the HFA in return for the services provided, such as Halal audit for up to a full man-day. A certification proposal that contains certification fees will be provided upon receiving the completed application form online",
+          "Sponsorships and payments were received for conference or training conducted, which do not compromise the HFA Impartiality.",
+          "Other resources as determined by the Board of Directors."
+        ]
+      },
+      "charityCommitment": {
+        "title": "Charity Commitment",
+        "paragraph": "The utilization of the income received from any source shall be applied solely towards achieving the visions and responsibilities of the HFA. All HFA surplus and yields directly go back to the Halal Food Foundation (HFF), the charitable arm of the HFA. The HFF is a registered UK charity concerned with education, outreach work, making bonds within the Muslim community, and creating awareness on leading a halal and healthy lifestyle. Funds attributed to our charitable arm are used for educational purposes and, of course, reserved for potential educational projects, events, and workshops that are to be governed by the charity in the future."
+      },
+      "financialReporting": {
+        "title": "Financial Reporting",
+        "paragraph": "Statutory accounts that kept records about the company and financial and accounting records are prepared from the HFA's financial records at the end of the financial year. Statutory accounts must include the following items:",
+        "items": [
+          "a 'balance sheet', which shows the value of everything the company owns, owes and is owed on the last day of the financial year;",
+          "a 'profit and loss account', which shows the company's sales, running costs, and the profit or loss it has made over the financial year;",
+          "notes about the accounts; and",
+          "a director's report"
+        ]
+      },
+      "delegatedAuthority": {
+        "title": "Delegated Authority Policies",
+        "paragraph": "The HFA shall have a Finance Policies and Procedures Manual covering its day-to-day operations and activities. The delegated authorities' list is prepared and maintained by the Financial Controller, approved by the Chief Executive and Chairman, and acknowledged by all employees."
+      }
+    },
+    "contact": {
+      "button": "CONTACT FOR DETAILS"
+    }
+  },
+  "complaintsAppealsProcedure": {
+    "pageTitle": "HFA Complaints & Appeals Procedure",
+    "sections": {
+      "guideTitle": "A guide to our complaints & appeals procedure",
+      "intro1": "Halal Food Authority (HFA) takes all concerns and complaints seriously as they provide us with opportunities to improve and maintain the high standards we strive to achieve.",
+      "intro2": "HFA recognizes that sometimes things go wrong, and actions or decisions do not meet the expectations. Therefore, feedback will help us resolve the issues or concerns in a procedural way, enabling us to redress the situation according to our quality standards, ethical and moral values, and business objectives without any potential compromise.",
+      "complaintDefinition": {
+        "title": "What is a complaint?",
+        "content": "HFA defines a complaint as 'an expression of discontent by a person or persons receiving a service (including any decision) from the organization that cannot be immediately resolved at the point of delivery, and about which the complainant desires a follow-up action is taken and a response provided.'"
+      },
+      "appealDefinition": {
+        "title": "What is an appeal?",
+        "content": "HFA defines an appeal as 'a formal request to the HFA to reconsider its certification decision following a conclusion of the certification procedure.'"
+      },
+      "procedure": {
+        "title": "Complaint & Appeals Procedure",
+        "content1": "Complaints and appeals should be made in writing and addressed to the 'Chief Executive of HFA,' giving your full name, details of the organization (if applicable) including phone number and email address, stating the nature of the complaint, and sending any relevant documents. Complaints and Appeals must be sent by emailing or by post to Halal Food Authority, Unit 15, Linen House, 253 Kilburn Lane, Queen's Park London, W10 4BQ.",
+        "content2": "Stage 1: Your complaint or appeal shall be dealt with by the panel of at-least two HFA officials headed by the Chief Executive. After investigation, a response will be generated for the complainant/appellant within 14 days of the complaint/appeal receipt.",
+        "content3": "Stage 2: If the response from the HFA is not satisfactory or does not meet the complainant/appellant's expectations, the matter may be lodged by the complainant/appellant within seven days of the response being received. Then the complaint/appeal shall be passed onto an independent Complaint Committee of the HFA to proceed further with the case."
+      },
+      "whoCanComplain": {
+        "title": "Who can raise a complaint?",
+        "content1": "HFA Complaints & Appeals Procedure is available to those who use or wish to use its services (including audit, inspection, and/or halal certification) and those involved and affected by HFA activities and events.",
+        "content2": "It would help if you shared your concerns or register a complaint when you are dissatisfied with any aspect of HFA's services or activities."
+      },
+      "afterComplaint": {
+        "title": "What will happen after the complaint is lodged?",
+        "content1": "HFA will acknowledge your complaint within five working days of receipt, and we will send a response in fourteen days from the date of receipt.",
+        "content2": "If an appeal is raised, the request will be forwarded to our independent Complaint and Appeals Committee for further processing, and we will write to you to inform you once this has happened.",
+        "content3": "Wherever possible, HFA will respect your confidentiality and keep your complaint/appeal confidential as far as possible but will be sharing all the details about the complaint/appeal with our Complaints and Appeals Committee, who shall advise if a formal hearing is necessary to deal with such complaint/appeal. In this instance, you shall be notified in writing; and any queries may be raised, or any further documentation may also be requested from you.",
+        "content4": "The decision of our independent Complaint and Appeals Committee on any complaint/appeal shall be concluded within twenty-eight days from the date it was received by the Committee, and such decision shall be final."
+      },
+      "equalityDiversity": {
+        "title": "Halal Food Authority Equality & Diversity Policy",
+        "intro": "The purpose of this policy is to provide equality and fairness for all in our employment and in the provision of services and not to discriminate on the grounds of gender, marital status, race, ethnic origin, colour, nationality, national origin, disability, religion or age.",
+        "commitment1": "Halal Food Authority (HFA) is committed to encouraging diversity and eliminating discrimination in both its role as an employer and a provider of services.",
+        "commitment2": "HFA aims to create a culture that respects and values each others' differences, promoting dignity, equality, and diversity, encouraging individuals to develop and maximize their true potential. We are committed wherever practicable to achieving and maintaining a workforce that broadly reflects the local community in which we operate.",
+        "commitment3": "HFA opposes all forms of unlawful and unfair discrimination. All employees, trustees, and volunteers, whether part-time, full-time, or temporary, will be treated fairly and with respect.",
+        "commitmentsTitle": "The HFA has commitments to Equality and Diversity as follows:",
+        "commitments": [
+          "To create an environment in which individual differences and all our employees' contributions, trustees, and volunteers are recognized and valued.",
+          "To create a working environment that promotes dignity and respect for all. No form of intimidation, bullying or harassment will be tolerated.",
+          "To ensure training, development, and progression opportunities are available to all.",
+          "To promote equality in the workplace, which it believes is good management practice and makes sound business sense.",
+          "To treat breaches of the equality policy seriously and to take disciplinary action when required.",
+          "To provide information and training to all employees, trustees, and volunteers to be fully aware of the issues relating to Equality and Diversity and their responsibilities relating to it."
+        ],
+        "conclusion": "Any form of discrimination by an employee, trustee, or volunteer is treated very seriously and, where appropriate, will be dealt with using the Disciplinary Procedure."
+      }
+    },
+    "contact": {
+      "button": "CONTACT FOR DETAILS"
+    }
+  },
+  "foodSamplingAnalysisPolicy": {
+    "pageTitle": "Halal Food Sampling & Analysis Policy",
+    "content": {
+      "paragraph1": "As a Halal Food Authority (HFA), we are conscious of our responsibilities to our customers (B2B & B2C). We aim to ensure that halal produce are safe, legal and authentic products and believe in providing the highest quality & halal standards of products and services to all our customers.",
+      "paragraph2": "To fulfil this requirement, the HFA is going to introduce the sampling and analysis of halal certified products to strengthen the HFA logo and brand in the market. This policy will help us to build the confidence in a better way in the retail and commercial market. Our main objective is to introduce, implement, operate and expand our policy across the United Kingdom, Asia, Middle East and the Europe, which we will achieve this through commitment and professionalism of our management team, staff and customers. Under the Halal Food Sampling & Analysis Policy (HF-SAP), the HFA will collect random and true representative samples (100g/mL) from their client's sites and sample frequency is determined and based the risk (Haram/Non-Halal contamination).",
+      "paragraph3": "The sampling will be done through independent third party for the B2B clients while the HFA will collect samples from the retail market for the B2C clients if available. The biased or doubtful samples will be recollected although their chance of error is rare. The collected samples will send to the HFA approved labs (ISO 17025) for the halal analysis. The certificate of analysis (COA) will be shared with clients with subject to the satisfactory report and management approval. If report is not satisfactory, then resampling will be taken place.",
+      "paragraph4": "The frequency of the sampling is based on risk, which is determined as a low, medium and high. The low, medium and high-risk sites will be analyzed at least once in a nine, six and three years, respectively. The COA will be send to the clients once it is ready. The HFA will ensure that the results and the COA will be free from biased and conflict of interest. The HFA approved & certified labs will be ISO-17025 accredited. The HFA will ensure to use approved and authenticated standards operation procedures for the testing of the halal products."
+    },
+    "contact": {
+      "button": "CONTACT FOR DETAILS"
+    }
+  },
+  "faqPage": {
+    "pageTitle": "FAQs",
+    "description": "Find detailed answers to your questions about halal food certification and standards at the Halal Food Authority website. Our comprehensive FAQs cover everything from certification processes to compliance guidelines, making us your go-to source for accurate and reliable information on halal practices.",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is Halal?",
+        "answer": "“Halal” means permissible in Islam, covering dietary laws, ethics, and business. It includes lawful food preparation, humane slaughter, and adherence to Islamic principles."
+      },
+      {
+        "id": 2,
+        "question": "What is mechanical slaughtering and does HFA accept it?",
+        "answer": "Mechanical slaughtering uses automated machinery for efficiency but is not accepted by HFA. We require hand-slaughtering by qualified Muslim slaughtermen to ensure compliance."
+      },
+      {
+        "id": 3,
+        "question": "Does Halal Food Authority allow stunning of birds and animals?",
+        "answer": "Yes, but with strict conditions. HFA prohibits captive bolt and percussion stunning. We allow controlled electric stunning with minimal amperage, verified by a veterinary surgeon, for poultry and ovine meat."
+      },
+      {
+        "id": 4,
+        "question": "What are E Numbers?",
+        "answer": "E Numbers are codes for food additives used in Europe. They ensure additives meet rigorous EU standards and regulations, covering colors (E100-E199), preservatives (E200-E299), antioxidants (E300-E399), and more."
+      },
+      {
+        "id": 5,
+        "question": "What are Importance of E Numbers?",
+        "answer": "E Numbers are crucial for halal certification as they identify the source and composition of food additives, which can be animal-derived, synthetic, or plant-based. Ensuring these additives meet Islamic dietary laws is essential for halal certification. Key factors include the source of additives, potential processing aids, contamination risks, and alcohol content. Reliable certification bodies assess these factors to confirm compliance with halal standards."
+      },
+      {
+        "id": 6,
+        "question": "What is our technical team like?",
+        "answer": "Our team of technical experts, Sharia scholars, food technologists, and auditors is accredited by top international halal organizations. We offer a comprehensive manual to help businesses establish effective halal assurance systems."
+      },
+      {
+        "id": 7,
+        "question": "Who is our regulators?",
+        "answer": "We are accredited by renowned international halal bodies, including EIAC (UAE), HAK (Turkey), BPJPH (Indonesia), Jakim (Malaysia), and recognized by SFDA (Saudi Arabia) and SASO. Our services are also acknowledged by MOPH (Qatar), MUIS (Singapore), CICOT (Thailand), and GIMDES (Turkey), and we are accredited under the SMIIC standard and WHFC membership for mutual recognition."
+      },
+      {
+        "id": 8,
+        "question": "What are halal cosmetics?",
+        "answer": "Halal cosmetics are beauty and personal care products that comply with Islamic law. They exclude alcohol, pork, and forbidden derivatives, and any animal-derived ingredients must come from halal-slaughtered animals. Produced under strict hygiene standards, halal-certified brands ensure adherence to religious and ethical criteria."
+      },
+      {
+        "id": 9,
+        "question": "What is the difference between authentic halal certification vs self-certification?",
+        "answer": "Certified products are validated by independent organizations to meet standards like halal, organic, or quality management. They undergo third-party verification and regular audits to ensure compliance. Self-certified products lack such validation and traceability."
+      },
+      {
+        "id": 10,
+        "question": "Does HFA certify Nandos?",
+        "answer": "No, HFA does not certify Nandos, however certain Nandos restaurants may source their chicken from Halal approved sources."
+      },
+      {
+        "id": 11,
+        "question": "Does animal/bird hear the Shahada or Tasmiya recited by the Slaughterman/men at slaughtering station?",
+        "answer": "Books of Fatawas do not make it mandatory. One should be mindful that the decibels in modern plants are so high at time that even the slaughterman has to wear earplugs."
+      },
+      {
+        "id": 12,
+        "question": "Does HFA have Muslim Slaughterman/men performing slaughter?",
+        "answer": "Yes, all slaughter is manually carried out by Muslim slaughterman/men whilst Bismillahi-Allahu Akbar is recited."
+      },
+      {
+        "id": 13,
+        "question": "Does HFA accept mechanical (fixed blade) slaughter?",
+        "answer": "No, all slaughter is done manually by hand to comply with HFA guidelines."
+      },
+      {
+        "id": 14,
+        "question": "Does Halal Food Authority allow stunning of birds and animals?",
+        "answer": "Yes, however, one has to be reminded that HFA has always maintained \"no stunning to kill\".\nCaptive Bolt Stunning – proscribed – prohibited\nPercussion Stunning – proscribed – prohibited (although above procedures for cattle are allowed by some Ulema's in Africa & Germany)\nHalal Food Authority allows controlled electric stun-with-minuscule amperage, with official Veterinary Surgeon validating that the animal or the birds do not die prior to slaughtering. There are two types of electric stunning that Halal Food Authority approves:\nWater-bath Stun – for Poultry\nElectric-Tong Stun – for Ovine meat"
+      },
+      {
+        "id": 15,
+        "question": "Does HFA approve/allow slaughtering whilst Shahada is played on tape recorder in the back ground?",
+        "answer": "The answer is emphatically 'No'. All slaughterman/men must recite Bismillahi-Allahu Akbar on each and every animal/bird."
+      },
+      {
+        "id": 16,
+        "question": "Why halal certification is required?",
+        "answer": "Halal certification ensures products meet Islamic dietary laws and boosts consumer trust by confirming adherence to halal guidelines. It helps businesses access the growing market of Muslim consumers and promotes transparency and traceability."
+      },
+      {
+        "id": 17,
+        "question": "How much does Halal certification cost?",
+        "answer": "The cost of halal certification varies based on factors such as the number of products, production site location, and intended market. For a precise estimate, submit an application, and we will provide a customized quote. As a non-profit, our goal is to support businesses in the halal market."
+      },
+      {
+        "id": 18,
+        "question": "What is the time frame for completing the certification process?",
+        "answer": "The certification process typically takes 4 to 6 weeks, depending on the promptness of document submission. For urgent cases, we offer expedited processing options."
+      },
+      {
+        "id": 19,
+        "question": "Do we have a qualified team to carry out the job?",
+        "answer": "Yes, we have a qualified team of food technologists, auditors, Islamic scholars, inspectors, and slaughtermen. We hold accreditations from leading halal organizations and offer a comprehensive manual to guide businesses in halal assurance."
+      },
+      {
+        "id": 20,
+        "question": "Is our certificate acceptable in the Middle East?",
+        "answer": "Yes, our certificate is accepted in the Middle East. We are accredited by EIAC (UAE), HAK (Turkiye), BPJPH (Indonesia), Jakim (Malaysia), and recognized by SFDA (Saudi Arabia) and SASO. We also have mutual recognition with other international bodies."
+      }
+    ]
+  },
+  "contactPage": {
+    "pageTitle": "Get In Touch",
+    "leftSide": {
+      "heading": "You tell us, We listen.",
+      "description": "Have questions about halal certification for your business? Reach out to the Halal Food Authority team for expert guidance and support."
+    },
+    "form": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Enter your name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter your email"
+      },
+      "companyName": {
+        "label": "Company Name",
+        "placeholder": "Enter company name"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Enter your message"
+      },
+      "required": "*",
+      "submit": "SUBMIT"
+    },
+    "contactInfo": {
+      "phone": "+44(0)2084467127",
+      "email": "info@halalfoodauthority.com",
+      "address": "Unit 15, Linen House, 253 Kilburn Lane, Queen's Park London, W10 4BQ United Kingdom"
+    }
+  },
+  "hfaEventPlanning2025": {
+    "pageTitle": "HFA Event Planning 2025",
+    "sections": {
+      "mainHeading": "Our National and International Event Participation",
+      "intro": "We are proud to be actively involved in a variety of prestigious events across the globe. These events offer us an invaluable platform to showcase our services, engage with industry leaders, and stay up-to-date with new developments and industry advancements. Our participation not only reinforces our commitment to excellence but also provides us with the opportunity to foster meaningful connections with our valued customers and partners. Below is a list of key events where we have a presence, both nationally and internationally:",
+      "events": [
+        {
+          "id": 1,
+          "title": "IFE – International Food & Drink Event",
+          "link": "https://www.ife.co.uk/",
+          "dates": "17 – 19 March",
+          "location": "London (Excel)",
+          "overview": "The IFE (International Food & Drink Event) is a major business-to-business exhibition for the food and drink industry. It takes place at ExCeL London from March 17-19, 2025. The event brings together around 1,500 food and drink suppliers under one roof, offering opportunities to discover new products, make business connections, and learn about industry trends."
+        },
+        {
+          "id": 2,
+          "title": "London Muslim Shopping Festival",
+          "link": "https://www.muslimshoppingfest.com/about-us/",
+          "dates": "22-23 February",
+          "location": "Excel London",
+          "overview": "Europe's largest pre-Ramadan event expects to welcome over 20,000 visitors and showcase more than 200 international stalls. This expansive event combines three key attractions in one: Halal Dining, a Shopping Festival, and the Muslim Travel Show."
+        },
+        {
+          "id": 3,
+          "title": "Makkah Halal Forum 2025",
+          "link": "https://ic-halal.com/event/makkah-halal-forum-2025/",
+          "dates": "February 25-27",
+          "location": "Makkah, Saudi Arabia",
+          "overview": "The Makkah Halal Forum is an international event that brings together stakeholders from over 70 countries to discuss developments and opportunities in the halal industry. The forum features business pavilions showcasing advancements in halal products and services, fostering collaboration and growth within the global halal market."
+        },
+        {
+          "id": 4,
+          "title": "Halal Expo Manchester",
+          "link": "https://www.halalexpomanchester.com/",
+          "dates": "14&15 June 2025",
+          "location": "Old Trafford Stadium Manchester M16 0SZ",
+          "overview": "An international trade and consumer event that brings together businesses, industry professionals, and consumers from various sectors focused on halal products and services."
+        },
+        {
+          "id": 5,
+          "title": "Malaysia International Halal Showcase (MIHAS)",
+          "link": "https://www.mihas.com.my/",
+          "dates": "17–20 September 2025",
+          "location": "Kuala Lumpur Convention Centre, Kuala Lumpur, Malaysia",
+          "overview": "An international halal showcase featuring a diverse range of halal products and services, from food to non-food sectors, including personal care, pharmaceuticals, finance, logistics, and packaging."
+        },
+        {
+          "id": 6,
+          "title": "Saudi International Halal Expo",
+          "link": "https://www.saudihalalexpo.com/",
+          "dates": "11- 13 November 2025",
+          "location": "Riyadh International Convention & Exhibition Center, Saudi Arabia",
+          "overview": "An international exhibition focusing on halal food, products, and services, including lifestyle, tourism, finance, cosmetics, and pharmaceuticals, aiming to showcase the latest developments in the global halal market."
+        },
+        {
+          "id": 7,
+          "title": "Halal Expo Istanbul",
+          "link": "https://helalexpo.com.tr/",
+          "dates": "26-29 November 2025",
+          "location": "Istanbul Expo Center, Istanbul, Turkey",
+          "overview": "A comprehensive halal expo covering sectors such as food and beverage, cosmetics, pharmaceuticals, Islamic finance, tourism, and textiles, aiming to connect industry professionals and promote halal products globally."
+        },
+        {
+          "id": 8,
+          "title": "Indonesia International Food & Horeca Expo",
+          "link": "https://allfoodindonesia.com/",
+          "dates": "30 April - 3 May 2025",
+          "location": "Tangerang",
+          "overview": "An International Exhibition of Food and Beverage Products, Technology, Ingredients, Additives, Raw Materials, Services, Equipment, and Supplies.",
+          "features": "Featuring: Bakery & Confectionery, Food & Hospitality, Food Ingredients, Healthy Food and Herbal, Retail & Franchising, Packaging."
+        },
+        {
+          "id": 9,
+          "title": "Food & Drink Exhibitions Paris – SIAL",
+          "link": "https://www.sial-network.com/",
+          "dates": "17-21 October 2026",
+          "location": "PARIS NORD VILLEPINTE",
+          "overview": "SIAL exhibitions feature exhibitors from different sectors of the food industry, including manufacturers, producers, distributors, and suppliers. Exhibitors often showcase their latest products, innovations, and technologies in food processing and packaging. They serve as important platforms for industry professionals to network, discover new products, and gain insights into global food trends and innovations."
+        },
+        {
+          "id": 10,
+          "title": "ISM Cologne 2025",
+          "link": "https://www.ism-cologne.com/",
+          "dates": "February 2-5, 2025",
+          "location": "Cologne, Germany",
+          "overview": "ISM Cologne is a leading trade fair for sweets and snacks, featuring a dedicated Halal Market segment that showcases halal-certified confectionery and snack products. This event provides a platform for industry professionals to explore trends and innovations in the halal segment of the confectionery market."
+        }
+      ]
+    }
+  },
+  "hfaWebinar2020": {
+    "pageTitle": "HFA Events",
+    "sections": {
+      "mainHeading": "HFA held its 1st successful webinar replacing Annual HFA Halal Industry Conference (HHIC)",
+      "videos": [
+        {
+          "id": 1,
+          "title": "Dr Abdul Matin Khan - Welcome Notes",
+          "url": "https://www.youtube.com/embed/CppPDLRfzFs"
+        },
+        {
+          "id": 2,
+          "title": "Mr Ahmed Latif - Closing Remarks",
+          "url": "https://www.youtube.com/embed/3iRAQJCgtw8"
+        }
+      ],
+      "postBrexitHeading": "Post Brexit: Taking British food and drink across the globe",
+      "content": {
+        "paragraph1": "Halal Food Authority (HFA) held its 1st international webinar conference on 3rd November 2020. This online event was attended by almost 300 dignitaries including leading mainstream manufacturers, regulators, halal producers, customers, researchers, educators, international certifiers, trade commissioners, Islamic Scholars and speakers from around the world. It was a remarkably successful event despite the passing of uncertainty due to Covid-19 pandemic. International speakers including Prof. Sukoso (BPJPH), Dr Essam (Gov't of Dubai), representative from DIT UK, KFC UK & Ireland, AHDB, Indonesian Embassy, and MATRADE were presenting during the Webinar. It is anticipated that with no deal scenario the UK trade would be significantly impacted by the Brexit. Due to this fact, the speakers discussed various topics that highlighted the opportunities, finding the way forward to tackle all challenges facing Halal industries pertaining post Brexit circumstances.",
+        "paragraph2": "Dr Abdul Matin Khan, the chairman of HFA has expressed his sincere gratitude to the attendees in his welcome notes, \"I would like to thank our eminent highly qualified and experienced speakers from all round the world who have very kindly spared their valuable time to express their expert views at the webinar. I would like to thank all the other global participants and guest audience who have shown interest to attend this webinar\".",
+        "paragraph3": "Dr Amir Masoom, the CEO of HFA said, \"this webinar is a humble effort to bring relevant Halal industry information at one platform to help the UK industry to find different markets for the preparation of Brexit.\" He also announced that we have managed to complete our HFA portal in which all the certification process from registration of the clients to the issuance of the certificate is now done online.",
+        "paragraph4": "The distinguished speakers and topics of this remarkable webinar also include Lord Trees, Emeritus Professor, University of Liverpool – Demonstration of Life (Halal Assurance Scheme), Dr Phil Hadley, International Market Development Director, AHDB – Market Opportunities in GCC, Mr Adil Khan, Trade & Investment Adviser, DIT – Food and Drink Opportunities in the UAE, Mr Megat Iskandar, Trade Commissioner, MATRADE – Supply Chain Alternatives, Ms Debby Tobing, Head of Corporate, DIT Jakarta – Halal Opportunities in Indonesia, Mr. Chris Wren, Operational Head, BritCham – Trade Facilitation for Exports to Indonesia, Mr. David Moran, Supply Chain Director, KFC – Sustaining Robust Supply Chain, Dr Awal Fuseini, Halal Sector Manager, AHDB – Animal Welfare Guidelines Accepted in Muslim Countries, Rizvan Khalid, Brexit and Demonstration of Life (Halal Exporter's Perspective) and Mr Gama Khan, Shazan Foods, Director – Exporting Halal Products: Experience from an Industry Perspective.",
+        "paragraph5": "The webinar was hosted by the HFA's Quality Manager, Hifza Ibrahim and finally concluded by the HFA's Trustee Mr Ahmed Latif."
+      }
+    }
+  },
+  "hfaUleemahMeeting2019": {
+    "pageTitle": "Board of Ulemah meeting synopsis - 23/01/19",
+    "content": {
+      "paragraph1": "On Wednesday the 23rd of January 2019 the Halal Food Authority's Sharia Board convened its quarterly meeting. The meeting focused on several issues including recent undertakings by Board members with regards to community awareness, discussions regarding Legal (sharia) issues, and future strategies.",
+      "paragraph2": "A key point discussed at the meeting was the roles and responsibilities of the Board members with regards to halal audits. The presence of Sharia Board members as part of the HFA audit team has – and will further, enhance the quality and credibility of the service provided by the HFA to the food and beverage industry."
+    }
+  },
+  "findMoreHalalFoodAuthority": {
+    "pageTitle": "Find More Halal Food Authority",
+    "productCategory": {
+      "heading": "What is your product category?",
+      "description": "Halal Food Authority is an industry-leading Halal Food Certification body. We specialise in Halal Certification of Food and Non-Food items including cosmetics, logistics, chemicals, additives & aromas, cleaning substances, packaging, pharmaceutical, ingredients, and much more.",
+      "categories": [
+        {
+          "id": 1,
+          "title": "Food & Beverages",
+          "description": "The food and beverage industry is one of the fastest-growing sectors in the Halal market. If you're operating within this",
+          "linkText": "Find more...."
+        },
+        {
+          "id": 2,
+          "title": "Cosmetics",
+          "description": "When evaluating whether cosmetics and personal care products meet halal standards, it is crucial that all ingredients",
+          "linkText": "Find more...."
+        },
+        {
+          "id": 3,
+          "title": "Pharmaceuticals",
+          "description": "The process of halal certification for pharmaceuticals ensures that all elements related to a drug's development",
+          "linkText": "Find more...."
+        },
+        {
+          "id": 4,
+          "title": "Ingredients",
+          "description": "Halal certification verifies that all ingredients in a product comply with Islamic dietary regulations. To qualify as",
+          "linkText": "Find more...."
+        },
+        {
+          "id": 5,
+          "title": "Additives & Aromas",
+          "description": "Halal certification guarantees that the additives and flavors used in food production adhere to Islamic dietary",
+          "linkText": "Find more...."
+        },
+        {
+          "id": 6,
+          "title": "Cleaning Substances",
+          "description": "The process of halal certification for cleaning agents confirms that these products conform to Islamic guidelines",
+          "linkText": "Find more...."
+        },
+        {
+          "id": 7,
+          "title": "Packaging Materials",
+          "description": "Halal certification is essential for packaging to ensure that all elements of the product, including its outer materials",
+          "linkText": "Find more...."
+        }
+      ]
+    },
+    "halalCertification": {
+      "heading": "Halal Certification Beyond Borders",
+      "description": "Halal Food Authority is an industry-leading Halal Food Certification body. We specialise in Halal Certification of Food and Non-Food items including cosmetics, logistics, chemicals, additives & aromas, cleaning substances, packaging, pharmaceutical, ingredients, and much more.",
+      "countries": [
+        {
+          "id": 1,
+          "name": "UK/EU"
+        },
+        {
+          "id": 2,
+          "name": "Saudi Arabia"
+        },
+        {
+          "id": 3,
+          "name": "UAE"
+        },
+        {
+          "id": 4,
+          "name": "Indonesia"
+        },
+        {
+          "id": 5,
+          "name": "Malaysia"
+        },
+        {
+          "id": 6,
+          "name": "Other World"
+        }
+      ]
+    },
+    "contactSection": {
+      "heading": "Let's Ensure Halal Integrity Together!",
+      "description": "Whether you're looking to produce halal products for the local market or plan to export globally, our expert team is ready to offer the best advice tailored to your unique needs and requirements. Get in touch with us, and we'll be delighted to assist you!",
+      "buttonText": "CONTACT NOW"
+    }
+  },
+  "foodAndBeverages": {
+    "pageTitle": "Food & Beverages",
+    "content": {
+      "heading": "Food & Beverages",
+      "description": "The food and beverage industry is one of the fastest-growing sectors in the Halal market. If you're operating within this sector, you understand the intense competition that defines it. Now, more than ever, it's crucial to distinguish yourself from competitors and reach a broader consumer base. We have an in-depth understanding of this industry. Achieving Halal certification can provide your company with a significant competitive advantage in the global market, enabling you to expand your customer base and boost sales.",
+      "buttonText": "CONTACT FOR MORE INFORMATION"
+    }
+  },
+  "cosmetics": {
+    "pageTitle": "Cosmetics",
+    "content": {
+      "paragraph1": "When evaluating whether cosmetics and personal care products meet halal standards, it is crucial that all ingredients adhere to these guidelines. For instance, lipstick can be ingested while eating or drinking. Therefore, if it contains haram ingredients—such as non-halal animal derivatives or ethanol—accidental ingestion would result in consuming something forbidden.",
+      "paragraph2": "To obtain halal certification, cosmetic products must exclude specific ingredients, especially those derived from non-halal animals, which are strictly prohibited. Additionally, the formulation should avoid using ethyl alcohol or any substances that could be harmful to health.",
+      "paragraph3": "Halal cosmetics are products manufactured, produced, and composed of ingredients that are permissible under Islamic law. The term \"halal\" translates to \"permissible\" in Arabic, extending beyond dietary laws to personal care and beauty products. These cosmetics are free from components prohibited by Muslim law, such as alcohol, certain animal byproducts, and harmful chemicals. Their appeal goes beyond religious compliance, as they align with values like purity, safety, ethical practices, and eco-consciousness.",
+      "buttonText": "CONTACT FOR MORE INFORMATION"
+    }
+  },
+  "pharmaceuticals": {
+    "pageTitle": "Pharmaceuticals",
+    "content": {
+      "description": "The process of halal certification for pharmaceuticals ensures that all elements related to a drug's development, including its ingredients, manufacturing practices, and handling, are in accordance with Islamic law. To qualify for halal certification, pharmaceutical products must not contain any haram (forbidden) substances, such as alcohol and its derivatives, as well as pork and its by-products. This certification involves a comprehensive evaluation of the ingredients, production methods, and packaging to ensure they meet halal requirements.",
+      "buttonText": "CONTACT FOR MORE INFORMATION"
+    }
+  },
+  "ingredients": {
+    "pageTitle": "Ingredients",
+    "content": {
+      "description": "Halal certification verifies that all ingredients in a product comply with Islamic dietary regulations. To qualify as halal, every ingredient must be permissible, which means it should not contain forbidden substances like alcohol, pork, or certain animal by-products. The certification process includes a thorough review of each ingredient, focusing on its origin, production methods, and handling practices. Furthermore, the facility where the product is processed is essential in upholding the halal status.",
+      "buttonText": "CONTACT FOR MORE INFORMATION"
+    }
+  },
+  "additivesAndAromas": {
+    "pageTitle": "Additives & Aromas",
+    "content": {
+      "description": "Halal certification guarantees that the additives and flavors used in food production adhere to Islamic dietary regulations. This process includes a thorough assessment of the origin, production techniques, and handling practices of all additives. It is imperative that these additives do not contain any haram (forbidden) substances, including alcohol or derivatives from pork. Likewise, the presence of haram flavors is significant; any product containing such flavors cannot be classified as halal. Upholding purity and compliance is crucial to satisfy the requirements of Muslim consumers.",
+      "buttonText": "CONTACT FOR MORE INFORMATION"
+    }
+  },
+  "packagingMaterials": {
+    "pageTitle": "Packaging Materials",
+    "content": {
+      "description": "Halal certification is essential for packaging to ensure that all elements of the product, including its outer materials, conform to Islamic principles. This certification process verifies that the materials employed, such as inks, adhesives, and coatings, do not contain any haram (forbidden) substances, such as those derived from animals or alcohol, which could undermine the halal status of the product. Additionally, it ensures that the packaging process is free from contamination by non-halal items and aligns with ethical standards. Such certification is vital for upholding the integrity of halal products from production to the consumer, as it guarantees that every aspect, including packaging, adheres to halal guidelines and provides assurance to consumers who follow Islamic dietary laws.",
+      "buttonText": "CONTACT FOR MORE INFORMATION"
+    }
+  },
+  "ourClients": {
+    "section1": {
+      "heading": "Unlock Opportunities for Growth and Innovation",
+      "description": "Explore the halal industry and unlock exciting opportunities! Whether it's food production, certification, ethical business practices, or global trade, halal opens doors to innovation and growth. With increasing demand worldwide, now is the perfect time to get involved and contribute to a thriving sector built on trust and integrity."
+    },
+    "section2": {
+      "heading": "Find Halal KFC restaurant near you!",
+      "paragraph1": "KFC in the UK offers halal options, but not all of their locations are halal-certified. Some KFC outlets in certain areas serve halal chicken that is certified by a <a style=\"display: inline; font-weight: inherit; font-size: inherit\" href=\"http://www.halalfoodauthority.com/\">Halal Food Authority</a>. These locations follow strict guidelines to ensure the food meets halal requirements, including sourcing meat from certified halal suppliers by <a style=\"display: inline; font-weight: inherit; font-size: inherit\" href=\"http://www.halalfoodauthority.com/\">Halal Food Authority UK</a> and avoiding cross-contamination with non-halal products.",
+      "paragraph2": "To find KFC location in the UK that serves as a halal menu, check their website and look at for the halal logo under the restaurant address <a style=\"display: inline; font-weight: inherit; font-size: inherit\" href=\"https://www.kfc.co.uk/choose-restaurant\">click here</a> . KFC outlets that offer halal options will also have signage indicating that they are halal-certified."
+    },
+    "pagination": {
+      "nextPost": "Next Post"
+    }
+  },
+  "ukParliamentDebate": {
+    "pressReleaseAlt": "Press Release",
+    "hfaPressReleaseAlt": "HFA Press Release letter",
+    "mainHeading": "UK Parliament Debate on banning Non-Stun Slaughter on 9th May – HFA Perspective",
+    "description": "A recent Early Day Motion (EDM 1394) was tabled in the UK Parliament on June 4, 2025, calling for a review of the legislative framework around non-stun slaughter. The motion expresses concern over the continued allowance of non-stun animal slaughter, particularly in halal meat production, and highlights veterinary evidence suggesting that pre-stunning reduces animal suffering. It urges the government to consider restricting or banning the practice and to introduce mandatory labelling of meat products based on the method of slaughter. Here is HFA point of view over the proposed ban.",
+    "pagination": {
+      "previousPost": "Previous Post",
+      "nextPost": "Next Post"
+    }
+  },
+  "exportingToIndonesia": {
+    "pressReleaseAlt": "Press Release",
+    "mainHeading": "Exporting your products to Indonesia",
+    "content": {
+      "paragraph1": "Halal certification will be mandatory for nearly all food and beverage products starting in October 2024.",
+      "paragraph2": "The new halal certification requirements for exporting food items to Indonesia, effective from October 2024, represent a crucial shift in the regulatory landscape for UK businesses. While the new standards are more stringent, they are designed to protect consumer trust and ensure that halal principles are strictly followed.",
+      "paragraph3": "UK exporters must take proactive steps to comply with these requirements, including engaging with accredited certifying bodies, upgrading traceability systems, and ensuring that all aspects of their production process meet halal standards. By doing so, they can continue to access the lucrative Indonesian market while upholding the highest standards of quality and integrity."
+    },
+    "timeline": {
+      "heading": "Timeline and Execution Stages",
+      "description": "The Halal law is being rolled out in phases. Here are the current key dates to remember:",
+      "dates": [
+        {
+          "date": "17 October 2024:",
+          "description": "The deadline for food and beverage products to obtain Halal certification."
+        },
+        {
+          "date": "17 October 2026:",
+          "description": "The deadline for chemicals and cosmetics to comply with the Halal certification requirement."
+        }
+      ]
+    },
+    "exportRequirements": {
+      "heading": "To export your products to Indonesia",
+      "points": [
+        "B2B products do not require Halal package labelling, however, need a Halal certificate.",
+        "B2C products (products sold in supermarkets) require Halal labelling for Indonesia."
+      ]
+    },
+    "contactInfo": "For more information, please <Link style=\"display: inline; font-weight: inherit; font-size: inherit\" to=\"\"> contact </Link> us",
+    "pagination": {
+      "previousPost": "Previous Post"
+    }
+  },
+  "events": {
+    "pageTitle": "Our Events",
+    "eventsList": [
+      {
+        "id": 1,
+        "title": "HFA WEBINAR-Industry Updates November 2020",
+        "alt": "HFA WEBINAR-Industry Updates November 2020",
+        "link": "hfa-webinar-2020"
+      },
+      {
+        "id": 2,
+        "title": "HFA Halal Industry Conference (HHIC) June 2019",
+        "alt": "HFA Halal Industry Conference (HHIC) June 2019",
+        "link": "hhic2019"
+      },
+      {
+        "id": 3,
+        "title": "HFA Halal Industry Conference (HHIC) May 2018",
+        "alt": "HFA Halal Industry Conference (HHIC) May 2018",
+        "link": "hhic2018"
+      },
+      {
+        "id": 4,
+        "title": "HFA Halal Industry Conference (HHIC) May 2017",
+        "alt": "HFA Halal Industry Conference (HHIC) May 2017",
+        "link": "hhic2017"
+      },
+      {
+        "id": 5,
+        "title": "HFA Halal Industry Conference (HHIC) May 2016",
+        "alt": "HFA Halal Industry Conference (HHIC) May 2016",
+        "link": "hhic2016"
+      },
+      {
+        "id": 6,
+        "title": "HFA Halal Industry Conference (HHIC) June 2015",
+        "alt": "HFA Halal Industry Conference (HHIC) June 2015",
+        "link": "hhic2015"
+      },
+      {
+        "id": 7,
+        "title": "Muslim Lifestyle Expo October 2016",
+        "alt": "Muslim Lifestyle Expo October 2016",
+        "link": "muslimlife2016"
+      }
+    ]
+  },
+  "hhic2019": {
+    "pageTitle": "HFA Event 2019",
+    "mainHeading": "HFA Halal Industry Conference (HHIC) June 2019",
+    "pressReleaseHeading": "Press Release <br /> HFA celebrated its 25-year anniversary by holding 5th Halal Industry <br /> Conference in London",
+    "content": {
+      "paragraph1": "HFA celebrated its 25-year anniversary by holding another high profile and well supported 5th Annual HFA Halal Industry Conference (HHIC) 2019, which was held at Hilton Kensington London yesterday (28th June 2019). Halal industry experts, leading mainstream manufacturers, regulators, halal producers, customers, researchers, educators, international certifiers, enforcement officers, Islamic Scholars, speakers and delegates from UK, Europe, the Middle-East and Far-East were in attendance. Representatives came together to attend the conference which was a marked success. There was also a mocktail reception and dinner, organized for delegates and speakers, before the conference day (Wednesday 26th June 2019).",
+      "paragraph2": "HFA Trustee, Mr Ahmed Latif received the audience with much thanks in his opening remarks and wished all the attendees a fruitful day.",
+      "paragraph3": "Amir Masoom, the Interim CEO of HFA expressed sincere appreciation to all HFA stakeholders, clients and specially the HFA staff who helped to make this journey successful. He also thanked all sponsors of this event for their contributions to make this event possible and successful.",
+      "paragraph4": "Dr Abdul Matin Khan, the Chairman of HFA has mentioned in his welcoming note, \"This is a special occasion because it represents our 25th anniversary of our existence in the Halal food industry. It has been a wonderful experience over the past twenty-five years and HFA has progressed by leaps and bounds during this period.\"",
+      "paragraph5": "The distinguished speakers of this remarkable conference include Professor Dr Winai Dahlan, Founder Director of Halal Science Centre, Chulalongkorn University Thailand, Dr Sulaiman Liu, Co-Founder & CEO of Halal Chain, UAE, Philip Hambling, Head of Food and Farming of National Farmers Union, Dr Haseeb Shabbir, Head of Marketing & Business Strategy, University of Hull, Helen Scott, Head of Sales of Symington's Food Service, Saqib Mohammed, Operations Director of RAQAM Consultancy, UAE, Erik Arokszallasi CEO of TE-Food International, Germany, Benedicte Renaville, Scientific Director of Progenus S.A, Belgium, Dr Claire White, Specialist Veterinary Manager of School of Veterinary Science, University of Bristol, Awal Fuseini, Halal Sector Manager of AHDB, Razan Alsous, founder of Yorkshire Dama Cheese Ltd and Salahudeen Kara, Technical Manager of HFA. They highlighted current issues, challenges, strengths & weaknesses of the Halal sector.",
+      "paragraph6": "Topics covered during the Day included; Branding, Marketing & Using Social Media Influence, Block Chain Technology – A Groundbreaking Development in Food Industry, Testing Methods – Accuracy & Authenticity, Halal Slaughter – Welfare & Brexit Implications as panel discussions. The Conference ended with timely and thoughtful discussions; informative presentations, QA sessions and plentiful networking opportunities.",
+      "paragraph7": "The HFA awarded its staff, scholars, clients, speakers and session chairs for their commitment to excellence and appreciation for their contribution.",
+      "paragraph8": "The conference was hosted by HFA's Tanveer Parkar and finally concluded by HFA's Trustee Mr Ehsan Choudhry.",
+      "paragraph9": "HFA thank all supporters, event sponsors and delegates who came together to make the HHIC a success, again. – Ends –",
+      "paragraph10": "Note to Editors: <br />Halal Food Authority (HFA) is an independent, voluntary, not-for-profit organisation operating as a commercial wing of a registered charity. The objective of HFA is to assure the Muslim community that the food certified as halal is genuinely in compliance with HFA Standards, Islamic Jurisprudence and applicable EU regulations. Concurrently, HFA promotes awareness of halal principles for halal production within the food industry, consumers and various national and international forums."
+    }
+  },
+  "hhic2018": {
+    "pageTitle": "HFA Event 2018",
+    "mainHeading": "HFA Halal Industry Conference (HHIC) May 2018",
+    "presentationsHeading": "Presentations",
+    "presentations": [
+      {
+        "id": 1,
+        "title": "Disruptive Change: Opportunities and Challenges of Halal market expansion",
+        "presenter": "By Victoria Boldison, Founder & CEO, Bolst Global",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_def376f047df4198952ff96cd4d745f4.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 2,
+        "title": "Disruptive Change: Opportunities and Challenges of Halal market expansion",
+        "presenter": "By Ronnie Faizal Tan, Director, Global Halal Hub Pte Ltd, Singapore",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_27aa94311a024b80a81261d2508f96e0.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 3,
+        "title": "Perception Vs Branding, effective ways to represent your halal brand in Muslim minority countries",
+        "presenter": "By Dr Aliakbar Jafri, Reader in Marketing, University of Strathclyde, UK",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_c44cbc37e2114b97a64605c91d0d4d96.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 4,
+        "title": "Perception Vs Branding, effective ways to represent your halal brand in Muslim minority countries",
+        "presenter": "By Saeeda Ahmed, Founding Director, Education Partnerships UK, Country Director, Aladdin Street & Director of Patron of Export Exchange",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_099a6ed075904f0e8bdcc66bf15d6b5f.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 5,
+        "title": "Halal Retailing, its effects on consumers' choices and its impact on scale of economies",
+        "presenter": "By Chris Gale, Social Mission Strategy and Policy Manager, Ben & Jerry's Europe",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_deaf23dbdbc54cbfa9e761fa6e6a5ec8.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 6,
+        "title": "Halal Retailing, its effects on consumers' choices and its impact on scale of economies",
+        "presenter": "By Dr Imran Kausar, Managing Director, KKR Halal Ltd, UK",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_799dbc0bc9df4a20a04516f7936ea0ae.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 7,
+        "title": "Halal Retailing, its effects on consumers' choices and its impact on scale of economies",
+        "presenter": "By Dr Gama Khan, Director, 1 Stop Halal",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_14905fb53eb244eba8dd36b502e8a01d.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 8,
+        "title": "Halal regulations, certifications, accreditations and recognitions",
+        "presenter": "By H.E. Amina Ahmed Mohammed, Chief Executive Officer of Emirates International Accreditation Center (EIAC)",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_92cdf00ac33b4578ae73938c51a4df7d.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 9,
+        "title": "Halal regulations, certifications, accreditations and recognitions",
+        "presenter": "By Yasin Zülfikaroğlu, Experienced Specialist in SMIIC General Secretariat, Turkey",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_529b899becba4034a9df8996465286a7.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 10,
+        "title": "Halal regulations, certifications, accreditations and recognitions",
+        "presenter": "By Dr Barbara Ruiz-Bejarano Davis, Director of International Relations, Instituto Halal, Spain",
+        "link": "https://67908e97-473e-40a4-a88c-3ba3a2e29db5.filesusr.com/ugd/8021f8_203881f0dc0f4b63bdce3ef28e67ce2e.pdf",
+        "linkText": "View"
+      }
+    ]
+  },
+  "hhic2017": {
+    "pageTitle": "HFA Event 2017",
+    "mainHeading": "HFA Halal Industry Conference (HHIC) May 2017",
+    "video": {
+      "title": "Highlights HFA 2017",
+      "url": "https://www.youtube.com/embed/2bBJI8yLN2g"
+    },
+    "presentationsHeading": "Presentations",
+    "presentations": [
+      {
+        "id": 1,
+        "title": "Challenges and Issues in the Malaysia Halal Certification",
+        "presenter": "BY DATO' DR SIRAJUDDIN SUHAIMEE, DIRECTOR OF HALAL HUB DIVISION, MALAYSIA",
+        "link": "http://halalfoodauthority.com/wp-content/uploads/2017/06/HFA-Challenges-and-issue-in-Malaysia-Halal-Cert.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 2,
+        "title": "Halal Food Industry in The Islamic Republic of Iran",
+        "presenter": "BY DR PEYMAN FALSAFI, DIRECTOR GENERAL & HEAD OF HALAL FOOD AND RELIGIOUS SUPERVISION, REPUBLIC OF IRAN",
+        "link": "http://halalfoodauthority.com/wp-content/uploads/2017/06/Landons-Halal-Conference-Iran-.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 3,
+        "title": "Halal Regulatory Framework in Indonesia",
+        "presenter": "BY VITTO RAFAEL TAHAR, MINISTER COUNSELLOR OF THE EMBASSY OF THE REPUBLIC OF INDONESIA, LONDON",
+        "link": "http://halalfoodauthority.com/wp-content/uploads/2017/06/Halal-Regulatory-Framework-in-Indonesia-rev090517.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 4,
+        "title": "Food Fraud Vulnerability Assessment",
+        "presenter": "BY IRINA ABD RAHMAN, ASSOCIATE DIRECTOR, RAS & FOOD SUPPLY AND INTEGRITY SERVICES, PWC MALAYSIA",
+        "link": "http://halalfoodauthority.com/wp-content/uploads/2017/06/Food-fraud-Vulnerability-Assessment.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 5,
+        "title": "Consumer Perception, Reaction and Behaviour on Halal Products: Industry Insight and Underlying Strategy",
+        "presenter": "BY NORBERT KAHMANN, STRATEGIC HALAL OFFICER, GLOBAL REGULATORY AFFAIRS, SYMRISE",
+        "link": "http://halalfoodauthority.com/wp-content/uploads/2017/06/Consumer-Perception-Reaction-and-Behaviour-on-Halal-Products-Industry-Insight-and-Underlying-Strategy.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 6,
+        "title": "Halal Food Fraud, Labelling and Misrepresentation by Shamsul Islam, Food Safety Officer, London Borough of Brent",
+        "presenter": "BY SHAMSUL ISLAM, FOOD SAFETY OFFICER, LONDON BOROUGH OF BRENT",
+        "link": "http://halalfoodauthority.com/wp-content/uploads/2017/06/Halal-Food-Fraud-Labelling-and-Misrepresentation.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 7,
+        "title": "Advanced Masterclass for Meat processors",
+        "presenter": "BY MIKE RICHARDSON, AHDB",
+        "link": "http://halalfoodauthority.com/wp-content/uploads/2017/06/Advanced-Masterclass-for-Meat-processors.pdf",
+        "linkText": "View"
+      }
+    ]
+  },
+  "hhic2016": {
+    "pageTitle": "HFA Event 2016",
+    "mainHeading": "HFA Halal Industry Conference (HHIC) May 2016",
+    "video": {
+      "title": "Highlights HFA 2016",
+      "url": "https://www.youtube.com/embed/YKF8X7QI1KQ"
+    },
+    "presentationsHeading": "Presentations",
+    "presentations": [
+      {
+        "id": 1,
+        "title": "HFA Policies and Procedures – An update",
+        "presenter": "BY SAQIB MOHAMMED, CHIEF EXECUTIVE HALAL FOOD AUTHORITY",
+        "link": "http://icreshfa.halalfoodauthority.com/wp-content/uploads/2016/11/Saqibs-presentation-HFA-industry-conference-2016V6-MR-SAQIB-MOHAMME....pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 2,
+        "title": "The Halal sector and it's position in the UK Meat Industry",
+        "presenter": "BY NORMAN BAGLEY- HEAD OF POLICY– AIMS",
+        "link": "http://icreshfa.halalfoodauthority.com/wp-content/uploads/2016/11/20160514-NJB-HFA-presentation-MR-NORMAN-BAGLEY.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 3,
+        "title": "An Overview of Halal Transportation, Logistics and Supply Chain",
+        "presenter": "",
+        "link": "http://icreshfa.halalfoodauthority.com/wp-content/uploads/2016/11/Halal-Logistics-and-Supply-Chain-2nd-HFA-Halal-Conference-26-May-2016....pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 4,
+        "title": "Halal Verified Engine (HVE)",
+        "presenter": "BY KHAIRIL ISMAHAFIZ",
+        "link": "http://icreshfa.halalfoodauthority.com/wp-content/uploads/2016/11/HFA-UK-Halal-Conference-26052016-KHAIRIL-ISMAHAFIZ.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 5,
+        "title": "Game Changing Branding in a Social Media Age",
+        "presenter": "BY DR. JONATHAN A.J. WILSON",
+        "link": "http://icreshfa.halalfoodauthority.com/wp-content/uploads/2016/11/HFA_Game-Changing-Branding_May2016_Wilson-DR-JONATHAN-WILSON.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 6,
+        "title": "English beef and Lamb- A competitive edge on welfare, quality and emerging export opportunities",
+        "presenter": "BY PHIL HADLEY AHDB",
+        "link": "http://icreshfa.halalfoodauthority.com/wp-content/uploads/2016/11/HFAconfnovideo-DR-PHIL-HADLEY.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 7,
+        "title": "Strategic Analysis of Halal globalisation and market growth patterns",
+        "presenter": "BY ABDALHAMID EVANS SENIOR STRATEGIST, IMARAT CONSULTANTS FOUNDER, HALALFOCUS.COM",
+        "link": "http://icreshfa.halalfoodauthority.com/wp-content/uploads/2016/11/Imarat-HFA-presentation-2016-MR-ABDALHAMID-EVANS.pdf",
+        "linkText": "View"
+      },
+      {
+        "id": 8,
+        "title": "Practical Challenges in Ensuring Halal Requirements in the Airline Industry",
+        "presenter": "BY LORAINE HUGHES HEAD OF TECHNICAL",
+        "link": "http://icreshfa.halalfoodauthority.com/wp-content/uploads/2016/11/Practical-Challenges-Halal-in-the-Airline-Industry-v02-LH-2016-05-25-....pdf",
+        "linkText": "View"
+      }
+    ]
+  },
+  "hhic2015": {
+    "pageTitle": "HFA Event 2015",
+    "mainHeading": "HFA Halal Industry Conference (HHIC) June 2015",
+    "subHeading": "RECENT AND POTENTIAL DEVELOPMENTS IN THE HALAL INDUSTRY",
+    "content": {
+      "paragraph1": "A short report on the HFA Seminar held on 30th April 2015 We at the Halal Food Authority (HFA) hosted our first industry focused event last Thursday (30th April 2015); held in the Imperial Suite at Royal Nawaab London. Our seminar on 'Recent and Potential Developments in the Halal Industry' attracted over 140 industry personnel – from representatives from major corporations such as Unilever, Kelloggs and KFC, smaller independent businesses and a host of media keen to cover the event. Hosted by the much sought after Rahim Jung, the event was opened by our Chairman, Dr Ghayasuddin Siddiqui and followed on by our CEO Saqib Mohammed. We had meticulously put together a programme of speakers that we were sure would keep our delegates interested and focused throughout the day and we are confident that we succeeded.",
+      "paragraph2": "First to take the stand to deliver his talk on 'Head-only stunning of poultry from a halal perspective' was Steve Wotton from the University of Bristol. Steve is a longstanding friend of the HFA and his interests include the electrophysical study of animal welfare issues particularly during stunning and slaughter. He delivered a concise, somewhat scientific presentation that was particularly interesting. The incorporation of video helped to highlight the topics he was raising and bring home the subject matter to the audience. Following Steve was the head of Research and Education at animal welfare group Compassion In World Farming – Dr Angela Wright. Her talk was centred on animal welfare compromises throughout the supply chain – irrespective of slaughter method. This was a very important topic and something important to cover in a seminar on halal in the UK – especially with the recent and pertinent halal hysteria that sporadically appears in the media. After Angela, Rizvan Khalid – senior director of Euro Quality Lambs (the largest Muslim-owned lamb abattoir in Europe) took to the podium to discuss improving slaughter methods without stunning.",
+      "paragraph3": "The aforementioned talks were followed by a panel discussion chaired by Dr Phil Hadley, the Head of Supply Chain Development at EBLEX and following a very engaging discussion with an excellent amount of audience participation, speakers were all given awards to thank them for their attendance and thought-provoking discussions. The second session of the day focused more on halal certification issues as opposed to animal welfare. On the panel we had Amina Ahmad, Director at the Dubai Accreditation Centre – discussing the role of accreditation bodies in halal quality infrastructure, Dr Mian Riaz from the Food Protein R&D Centre at Texas University – discussing doubtful food additives being a challenge in halal food processing, Dr Munir Chaudhry of the Islamic Food and Nutrition Council of America (IFANCA) talking about emerging halal markets and last, but by no means least, Dr Linda Amirat of Leatherhead Food Research presenting on GCC Food Laws. All presentations were well presented and finely put together, they brought up excellent topics of conversation amongst our audience and delegates were able to question our speakers; several were after advice and halal suitability of a variety of additives that they were thinking of adding to new products and whether these would be suitable for export purposes to the Middle East. A great opportunity to seek advice from experts in the field.",
+      "paragraph4": "The Q&A session for this segment was chaired by Abdalhamid Evans of Imarat Consultants – who did a fantastic job. Following both presentation segments, a delicious three course meal was served up by Royal Nawaab, a traditional Pakistani feast if we do say so ourselves! Praise for the food was given by many – we were given thanks that we had not put on the usual cold-food buffet that is synonymous with many seminars and conferences in the UK! We are glad that everyone felt suitably fed and watered following lunch. After a half day filled with thought-provoking discussion and with everyone full of delightful Pakistani cuisine, Birmingham Trading Standards delivered a short talk on Halal food fraud and then our award ceremony began. We at the HFA are thankful to all of our clients but we felt it necessary to award our most longstanding clients for their continued halal compliance. Randall Parker Foods, Raj Foods, Unilever UK Limited and Aarhaus Karl Ishamns UK Limited all received awards of recognition for being clients of the HFA for 10+ years and our 15+ years awards were awarded to Kelloggs and Kitchen Range Foods. We take our client relationship and integrity very seriously and felt it imperative to award our clients something from our side to recognise their continued good work.",
+      "paragraph5": "Also given awards for recognition were Halal Focus and the Meat Trades Journal for their exceptional coverage of halal issues in the wider media – something that is integral in this day and age – as well as two of our staff members, Akbar Hussain and Justyna Gorna for their exceptional work for our organisation and unwavering commitment. We asked KFC, Kelloggs and Muntons to deliver a few words before the close of the day, detailing their relationship with HFA, why they opted for HFA certification as opposed to aligning themselves with other certifiers, what halal means to them etc. and these were all delivered with poise – the Kelloggs speech was particularly amusing and lighthearted, it was the representatives first time ever presenting and we think he did a wonderful job! All in all, it proved to be a fantastic event and we are proud that it went off without a hitch. We look forward to organising more events like these in the future and thank all of those that attended and made it into the success that it was."
+    },
+    "presentationsHeading": "Presentations from the seminar:",
+    "presentations": [
+      {
+        "id": 1,
+        "title": "Head-Only stunning of Poultry from a Halal prespective",
+        "presenter": "by Mr Steve Wotton"
+      },
+      {
+        "id": 2,
+        "title": "Farmed- Animal Welfare",
+        "presenter": "by Dr.Angela J. Wright"
+      },
+      {
+        "id": 3,
+        "title": "Doubtful Food Additives",
+        "presenter": "by Dr. Mian N. Riaz"
+      },
+      {
+        "id": 4,
+        "title": "Halal Verified Engine (HVE)",
+        "presenter": "BY KHAIRIL ISMAHAFIZ"
+      },
+      {
+        "id": 5,
+        "title": "Game Changing Branding in a Social Media Age",
+        "presenter": "BY DR. JONATHAN A.J. WILSON"
+      },
+      {
+        "id": 6,
+        "title": "Halal Compliance Training Courses",
+        "presenter": "by Dr. Peter R. Sheard"
+      },
+      {
+        "id": 7,
+        "title": "Halal Fraud Investigations",
+        "presenter": "by Birmingham Trading Standards"
+      },
+      {
+        "id": 8,
+        "title": "Improving Slaughter Without Stunning",
+        "presenter": "by Mr. Rizvan Khalid"
+      },
+      {
+        "id": 9,
+        "title": "GCC Food Law",
+        "presenter": "by Dr. Linda Amirat"
+      },
+      {
+        "id": 10,
+        "title": "Role of Accreditation Bodies in Halal Quality Infrastructue",
+        "presenter": "by Ms. Amina Ahmed Mohammed"
+      }
+    ]
+  },
+  "muslimExpo": {
+    "heroTitle": "HFA Event 2016",
+    "mainTitle": "Muslim Lifestyle Expo, 2016",
+    "imageAlt": "Muslim Lifestyle Expo event",
+    "description": "Over the weekend Olympia, London was the place to be for families as it held the second Muslim Lifestyle Expo (MLE). The event was a huge success and Halal Food Authority (HFA) was part of this exciting experience. Stationed at stand D34 situated around the main performance stage meant HFA were more visible to public who were keen to know more. This was our calling, our purpose! Here are some of the highlights from the event."
+  }
+}
