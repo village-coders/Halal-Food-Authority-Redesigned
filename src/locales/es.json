@@ -42,9 +42,9 @@
       "our-events": "Eventos"
     },
     "home": {
-      "title": "Inicio",
-      "description": "Halal Food Authority - Organismo líder en certificación halal que garantiza normas globales",
-      "keywords": "certificación halal, halal food authority, normas halal mundiales"
+      "title": "Halal Food Authority | Principal organismo de certificación Halal",
+      "description": "Halal Food Authority (HFA) es un organismo de certificación halal líder y reconocido internacionalmente, que certificar alimentos, bebidas, cosméticos, productos farmacéuticos, ingredientes y envases en toda Europa y en todo el mundo.",
+      "keywords": "Halal Food Authority, HFA, certificación halal Europa, certificado halal, certificación de alimentos halal, cosméticos halal, productos farmacéuticos halal, auditoría halal, normas halal globales"
     },
     "about": {
       "title": "Sobre nosotros",
@@ -214,11 +214,11 @@
   },
   "home": {
     "ui": {
-      "utilityPill": "El principal organismo de certificación Halal del Reino Unido",
-      "utilitySub": "Acreditado internacionalmente desde 1994 · Londres, Reino Unido",
-      "heroBadge": "Est. 1994 · Reino Unido",
+      "utilityPill": "Principal organismo de certificación Halal",
+      "utilitySub": "Acreditados internacionalmente desde 1994 · Europa y todo el mundo",
+      "heroBadge": "Fundada en 1994 · Autoridad Halal Global",
       "sealTitle": "Garantía Halal Global",
-      "sealSub": "Autoridad Acreditada · Reino Unido",
+      "sealSub": "Organismo de certificación acreditado",
       "sealCredentials": [
         "Auditorías Técnicas e Islámicas Independientes",
         "Reconocido en el CCG, Indonesia, Malasia y Europa",
@@ -246,7 +246,7 @@
       "referenceEyebrow": "Cumplimiento Global",
       "footerCtaEyebrow": "Inicie su Certificación",
       "footerCtaTitle": "¿Listo para certificar sus productos a nivel global?",
-      "footerCtaDesc": "Asóciese con la autoridad de certificación Halal más confiable del Reino Unido para acceder a los mercados internacionales con total confianza."
+      "footerCtaDesc": "Asóciate con una autoridad de certificación Halal líder y de confianza para acceder a los mercados europeos e internacionales con total seguridad."
     },
     "nav": {
       "home": "Inicio",

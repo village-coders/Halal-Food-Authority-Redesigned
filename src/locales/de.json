@@ -42,9 +42,9 @@
       "our-events": "Veranstaltungen"
     },
     "home": {
-      "title": "Startseite",
-      "description": "Halal Food Authority - Führende Halal-Zertifizierungsstelle zur Gewährleistung globaler Standards",
-      "keywords": "halal-zertifizierung, halal food authority, weltweite halal-standards"
+      "title": "Halal Food Authority | Führende Halal-Zertifizierungsstelle",
+      "description": "Halal Food Authority (HFA) ist eine führende, international anerkannte Halal-Zertifizierungsstelle, die Lebensmittel, Getränke, Kosmetika, Pharmazeutika, Inhaltsstoffe und Verpackungen in ganz Europa und weltweit zertifiziert.",
+      "keywords": "Halal Food Authority, HFA, Halal-Zertifizierung Europa, Halal-Zertifikat, Halal-Lebensmittelzertifizierung, Halal-Kosmetika, Halal-Pharmazeutika, Halal-Audit, globale Halal-Standards"
     },
     "about": {
       "title": "Über uns",
@@ -214,11 +214,11 @@
   },
   "home": {
     "ui": {
-      "utilityPill": "Die führende Halal-Zertifizierungsstelle des Vereinigten Königreichs",
-      "utilitySub": "International akkreditiert seit 1994 · London, Vereinigtes Königreich",
-      "heroBadge": "Gegr. 1994 · Vereinigtes Königreich",
+      "utilityPill": "Führende Halal-Zertifizierungsstelle",
+      "utilitySub": "International akkreditiert seit 1994 · Europa und weltweit",
+      "heroBadge": "Gegr. 1994 · Globale Halal-Behörde",
       "sealTitle": "Globale Halal-Garantie",
-      "sealSub": "Akkreditierte Behörde · UK",
+      "sealSub": "Akkreditierte Zertifizierungsstelle",
       "sealCredentials": [
         "Unabhängige islamisch-wissenschaftliche und technische Audits",
         "Anerkannt in der GCC, Indonesien, Malaysia und Europa",
@@ -246,7 +246,7 @@
       "referenceEyebrow": "Globale Compliance",
       "footerCtaEyebrow": "Beginnen Sie Ihre Zertifizierung",
       "footerCtaTitle": "Sind Sie bereit, Ihre Produkte weltweit zu zertifizieren?",
-      "footerCtaDesc": "Arbeiten Sie mit der vertrauenswürdigsten Halal-Zertifizierungsstelle des Vereinigten Königreichs zusammen, um internationale Märkte mit Zuversicht zu erschließen."
+      "footerCtaDesc": "Arbeiten Sie mit einer führenden, vertrauenswürdigen Halal-Zertifizierungsstelle zusammen, um sicheren Zugang zu europäischen und internationalen Märkten zu erhalten."
     },
     "nav": {
       "home": "Startseite",

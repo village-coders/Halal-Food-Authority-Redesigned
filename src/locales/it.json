@@ -42,9 +42,9 @@
       "our-events": "Eventi"
     },
     "home": {
-      "title": "Home",
-      "description": "Halal Food Authority - Organismo leader di certificazione halal che garantisce standard globali",
-      "keywords": "certificazione halal, halal food authority, standard halal globali"
+      "title": "Halal Food Authority | Ente di Certificazione Halal Leader",
+      "description": "Halal Food Authority (HFA) è un ente di certificazione halal leader riconosciuto a livello internazionale, che certifica alimenti, bevande, cosmetici, prodotti farmaceutici, ingredienti e imballaggi in Europa e in tutto il mondo.",
+      "keywords": "Halal Food Authority, HFA, certificazione halal Europa, certificato halal, certificazione alimentare halal, cosmetici halal, prodotti farmaceutici halal, audit halal, standard halal globali"
     },
     "about": {
       "title": "Chi siamo",
@@ -214,11 +214,11 @@
   },
   "home": {
     "ui": {
-      "utilityPill": "Il principale ente di certificazione Halal del Regno Unito",
-      "utilitySub": "Accreditato a livello internazionale dal 1994 · Londra, Regno Unito",
-      "heroBadge": "Fondata nel 1994 · Regno Unito",
+      "utilityPill": "Ente di Certificazione Halal Leader",
+      "utilitySub": "Accreditati Internazionalmente dal 1994 · In Europa e nel Mondo",
+      "heroBadge": "Fondata nel 1994 · Autorità Halal Globale",
       "sealTitle": "Garanzia Halal Globale",
-      "sealSub": "Ente Accreditato · Regno Unito",
+      "sealSub": "Ente di Certificazione Accreditato",
       "sealCredentials": [
         "Audit islamici e tecnici indipendenti",
         "Riconosciuto in tutto il Consiglio di Cooperazione del Golfo (GCC), Indonesia, Malesia ed Europa",
@@ -246,7 +246,7 @@
       "referenceEyebrow": "Conformità Globale",
       "footerCtaEyebrow": "Inizia la tua certificazione",
       "footerCtaTitle": "Pronto a certificare i tuoi prodotti a livello globale?",
-      "footerCtaDesc": "Collabora con l'ente di certificazione Halal più affidabile del Regno Unito per accedere ai mercati internazionali con sicurezza."
+      "footerCtaDesc": "Collabora con un'autorità di certificazione Halal leader e di fiducia per accedere con sicurezza ai mercati europei e internazionali."
     },
     "nav": {
       "home": "Home",

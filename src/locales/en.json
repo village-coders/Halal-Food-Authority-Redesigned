@@ -43,9 +43,9 @@
     },
     
     "home": {
-      "title": "Halal Food Authority | UK's Leading Halal Certification Body",
-      "description": "Halal Food Authority (HFA) is the UK's leading internationally recognised halal certification body, certifying food, beverages, cosmetics, pharmaceuticals, ingredients, and packaging worldwide.",
-      "keywords": "Halal Food Authority, HFA, halal certification UK, halal certificate, halal food certification, halal cosmetics, halal pharmaceuticals, halal audit, global halal standards"
+      "title": "Halal Food Authority | Leading Halal Certification Body",
+      "description": "Halal Food Authority (HFA) is a leading internationally recognised halal certification body, certifying food, beverages, cosmetics, pharmaceuticals, ingredients, and packaging across Europe and worldwide.",
+      "keywords": "Halal Food Authority, HFA, halal certification Europe, halal certificate, halal food certification, halal cosmetics, halal pharmaceuticals, halal audit, global halal standards"
     },
     
     "about": {
@@ -248,11 +248,11 @@
   },
   "home" : {
     "ui": {
-      "utilityPill": "UK's Leading Halal Certification Body",
-      "utilitySub": "Internationally Accredited Since 1994 · London, United Kingdom",
-      "heroBadge": "Est. 1994 · United Kingdom",
+      "utilityPill": "Leading Halal Certification Body",
+      "utilitySub": "Internationally Accredited Since 1994 · Europe & Worldwide",
+      "heroBadge": "Est. 1994 · Global Halal Authority",
       "sealTitle": "Global Halal Assurance",
-      "sealSub": "Accredited Authority · UK",
+      "sealSub": "Accredited Certification Authority",
       "sealCredentials": [
         "Independent Islamic Scholarly & Technical Audits",
         "Recognised Across GCC, Indonesia, Malaysia & Europe",
@@ -280,7 +280,7 @@
       "referenceEyebrow": "Global Compliance",
       "footerCtaEyebrow": "Begin Your Certification",
       "footerCtaTitle": "Ready to Certify Your Products Globally?",
-      "footerCtaDesc": "Partner with the UK's most trusted Halal certification authority to unlock international markets with confidence."
+      "footerCtaDesc": "Partner with a leading, trusted Halal certification authority to unlock European and international markets with confidence."
     },
     "nav": {
       "home": "Home",

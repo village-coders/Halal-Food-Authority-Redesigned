@@ -130,7 +130,7 @@ async function translateWithGemini(strings, langCode) {
   const langName = TARGET_LANGUAGES[langCode].name;
 
   const prompt = [
-    `You are an official translator for the Halal Food Authority (HFA), the UK's leading Halal certification body.`,
+    `You are an official translator for the Halal Food Authority (HFA), a leading international Halal certification body.`,
     `Translate the following JSON array of English UI/website strings into formal, accurate ${langName}.`,
     `Rules:`,
     `- Return ONLY a valid JSON array of strings of the exact same length and order.`,
