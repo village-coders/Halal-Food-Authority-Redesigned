@@ -247,6 +247,41 @@
     }
   },
   "home" : {
+    "ui": {
+      "utilityPill": "UK's Leading Halal Certification Body",
+      "utilitySub": "Internationally Accredited Since 1994 · London, United Kingdom",
+      "heroBadge": "Est. 1994 · United Kingdom",
+      "sealTitle": "Global Halal Assurance",
+      "sealSub": "Accredited Authority · UK",
+      "sealCredentials": [
+        "Independent Islamic Scholarly & Technical Audits",
+        "Recognised Across GCC, Indonesia, Malaysia & Europe",
+        "Food, Beverages, Cosmetics, Pharma & Packaging",
+        "Aligned with OIC/SMIIC, GSO & ISO Standards"
+      ],
+      "aboutEyebrow": "Heritage & Integrity",
+      "aboutBadgeLabel": "Years of Halal Excellence",
+      "aboutPillars": [
+        "Independent Audits",
+        "Global Recognition",
+        "Scholarly Governance"
+      ],
+      "servicesEyebrow": "Certification Scope",
+      "manualEyebrow": "Official Standards",
+      "partnersEyebrow": "Global Recognition",
+      "partnersTitle": "International Accreditations & Partners",
+      "faqEyebrow": "Knowledge Base",
+      "newsEyebrow": "Press & Insights",
+      "newsBadges": [
+        "Certified Clients",
+        "Press Release",
+        "Global Trade"
+      ],
+      "referenceEyebrow": "Global Compliance",
+      "footerCtaEyebrow": "Begin Your Certification",
+      "footerCtaTitle": "Ready to Certify Your Products Globally?",
+      "footerCtaDesc": "Partner with the UK's most trusted Halal certification authority to unlock international markets with confidence."
+    },
     "nav": {
       "home": "Home",
       "about": "About us",

@@ -1,4 +1,5 @@
 import React from "react";
+import { useTranslation } from "react-i18next";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
 
@@ -34,12 +35,14 @@ const partners = [
 ];
 
 export default function LogoSlider() {
+  const { t } = useTranslation();
+
   return (
     <section className="logo-slider-section">
       <div className="container">
         <div className="logo-slider-header">
-          <span className="section-eyebrow centered">Global Recognition</span>
-          <h2 className="logo-slider-title">International Accreditations &amp; Partners</h2>
+          <span className="section-eyebrow centered">{t("home.ui.partnersEyebrow")}</span>
+          <h2 className="logo-slider-title">{t("home.ui.partnersTitle")}</h2>
         </div>
 
         <Swiper

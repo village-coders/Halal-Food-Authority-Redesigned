@@ -15,7 +15,7 @@ export default function Manual() {
         viewport={{ once: true, margin: "-80px" }}
         transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
       >
-        <span className="section-eyebrow centered light">Official Standards</span>
+        <span className="section-eyebrow centered light">{t("home.ui.manualEyebrow")}</span>
         <h2 className="manual-title">{t("home.manual.title")}</h2>
 
         <p className="manual-description">

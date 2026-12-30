@@ -11,7 +11,7 @@ const Reference = () => {
     <section className="reference-section">
       <div className="container">
         <div className="reference-header">
-          <span className="section-eyebrow centered">Global Compliance</span>
+          <span className="section-eyebrow centered">{t("home.ui.referenceEyebrow")}</span>
           <h2 className="reference-main-title">{t("home.reference.title")}</h2>
         </div>
 

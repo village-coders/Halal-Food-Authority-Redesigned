@@ -49,7 +49,7 @@ export default function Services() {
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.65 }}
           >
-            <span className="section-eyebrow light">Certification Scope</span>
+            <span className="section-eyebrow light">{t("home.ui.servicesEyebrow")}</span>
             <h2 className="services-title">{t("home.services.title")}</h2>
             <p>{t("home.services.intro")}</p>
           </motion.div>

@@ -213,6 +213,41 @@
     }
   },
   "home": {
+    "ui": {
+      "utilityPill": "El principal organismo de certificación Halal del Reino Unido",
+      "utilitySub": "Acreditado internacionalmente desde 1994 · Londres, Reino Unido",
+      "heroBadge": "Est. 1994 · Reino Unido",
+      "sealTitle": "Garantía Halal Global",
+      "sealSub": "Autoridad Acreditada · Reino Unido",
+      "sealCredentials": [
+        "Auditorías Técnicas e Islámicas Independientes",
+        "Reconocido en el CCG, Indonesia, Malasia y Europa",
+        "Alimentos, Bebidas, Cosméticos, Farmacéuticos y Envasado",
+        "Alineado con las normas OIC/SMIIC, GSO e ISO"
+      ],
+      "aboutEyebrow": "Herencia e Integridad",
+      "aboutBadgeLabel": "Años de Excelencia Halal",
+      "aboutPillars": [
+        "Auditorías Independientes",
+        "Reconocimiento Global",
+        "Gobernanza Académica"
+      ],
+      "servicesEyebrow": "Alcance de la Certificación",
+      "manualEyebrow": "Normas Oficiales",
+      "partnersEyebrow": "Reconocimiento Global",
+      "partnersTitle": "Acreditaciones y Socios Internacionales",
+      "faqEyebrow": "Base de Conocimiento",
+      "newsEyebrow": "Prensa y Perspectivas",
+      "newsBadges": [
+        "Clientes Certificados",
+        "Comunicado de Prensa",
+        "Comercio Global"
+      ],
+      "referenceEyebrow": "Cumplimiento Global",
+      "footerCtaEyebrow": "Inicie su Certificación",
+      "footerCtaTitle": "¿Listo para certificar sus productos a nivel global?",
+      "footerCtaDesc": "Asóciese con la autoridad de certificación Halal más confiable del Reino Unido para acceder a los mercados internacionales con total confianza."
+    },
     "nav": {
       "home": "Inicio",
       "about": "Sobre nosotros",

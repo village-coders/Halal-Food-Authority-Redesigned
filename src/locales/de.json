@@ -213,6 +213,41 @@
     }
   },
   "home": {
+    "ui": {
+      "utilityPill": "Die führende Halal-Zertifizierungsstelle des Vereinigten Königreichs",
+      "utilitySub": "International akkreditiert seit 1994 · London, Vereinigtes Königreich",
+      "heroBadge": "Gegr. 1994 · Vereinigtes Königreich",
+      "sealTitle": "Globale Halal-Garantie",
+      "sealSub": "Akkreditierte Behörde · UK",
+      "sealCredentials": [
+        "Unabhängige islamisch-wissenschaftliche und technische Audits",
+        "Anerkannt in der GCC, Indonesien, Malaysia und Europa",
+        "Lebensmittel, Getränke, Kosmetik, Pharmazeutika und Verpackungen",
+        "Ausgerichtet auf OIC/SMIIC-, GSO- und ISO-Normen"
+      ],
+      "aboutEyebrow": "Tradition und Integrität",
+      "aboutBadgeLabel": "Jahre der Halal-Exzellenz",
+      "aboutPillars": [
+        "Unabhängige Audits",
+        "Globale Anerkennung",
+        "Wissenschaftliche Governance"
+      ],
+      "servicesEyebrow": "Zertifizierungsumfang",
+      "manualEyebrow": "Offizielle Standards",
+      "partnersEyebrow": "Globale Anerkennung",
+      "partnersTitle": "Internationale Akkreditierungen und Partner",
+      "faqEyebrow": "Wissensdatenbank",
+      "newsEyebrow": "Presse und Einblicke",
+      "newsBadges": [
+        "Zertifizierte Kunden",
+        "Pressemitteilung",
+        "Globaler Handel"
+      ],
+      "referenceEyebrow": "Globale Compliance",
+      "footerCtaEyebrow": "Beginnen Sie Ihre Zertifizierung",
+      "footerCtaTitle": "Sind Sie bereit, Ihre Produkte weltweit zu zertifizieren?",
+      "footerCtaDesc": "Arbeiten Sie mit der vertrauenswürdigsten Halal-Zertifizierungsstelle des Vereinigten Königreichs zusammen, um internationale Märkte mit Zuversicht zu erschließen."
+    },
     "nav": {
       "home": "Startseite",
       "about": "Über uns",

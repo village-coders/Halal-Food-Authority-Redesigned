@@ -15,7 +15,7 @@ export default function RecentNews() {
 
   const newsItems = t("home.news.newsItems", { returnObjects: true });
   const images = [image, image2, image3];
-  const badges = ["Certified Clients", "Press Release", "Global Trade"];
+  const badges = t("home.ui.newsBadges", { returnObjects: true });
   const newsLinks = [
     `/${currentLang}/our-clients`,
     `/${currentLang}/uk-parliament-debate-on-banning-non-stun-slaughter-on-9th-may-hfa-perspective`,
@@ -26,7 +26,7 @@ export default function RecentNews() {
     <section className="news-section">
       <div className="container">
         <div className="news-header">
-          <span className="section-eyebrow">Press &amp; Insights</span>
+          <span className="section-eyebrow">{t("home.ui.newsEyebrow")}</span>
           <h2 className="news-main-title">{t("home.news.title")}</h2>
         </div>
 

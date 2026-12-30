@@ -10,12 +10,17 @@ export default function Hero() {
 
   const currentLang = lng ?? i18n.resolvedLanguage ?? "en";
 
-  const credentials = [
-    { icon: <ShieldCheck size={16} />, text: "Independent Islamic Scholarly & Technical Audits" },
-    { icon: <Globe2 size={16} />, text: "Recognised Across GCC, Indonesia, Malaysia & Europe" },
-    { icon: <Award size={16} />, text: "Food, Beverages, Cosmetics, Pharma & Packaging" },
-    { icon: <CheckCircle2 size={16} />, text: "Aligned with OIC/SMIIC, GSO & ISO Standards" },
+  const sealTexts = t("home.ui.sealCredentials", { returnObjects: true });
+  const sealIcons = [
+    <ShieldCheck key="s" size={16} />,
+    <Globe2 key="g" size={16} />,
+    <Award key="a" size={16} />,
+    <CheckCircle2 key="c" size={16} />,
   ];
+  const credentials = (Array.isArray(sealTexts) ? sealTexts : []).map((text, idx) => ({
+    icon: sealIcons[idx] || <CheckCircle2 size={16} />,
+    text,
+  }));
 
   return (
     <section className="hero geo-pattern-bg">
@@ -29,7 +34,7 @@ export default function Hero() {
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
               <span className="hero-badge-dot" />
-              <span>Est. 1994 · United Kingdom</span>
+              <span>{t("home.ui.heroBadge")}</span>
             </motion.div>
 
             <motion.h1
@@ -84,8 +89,8 @@ export default function Hero() {
                 <img src={sealLogo} alt="HFA Certification Seal" />
               </div>
               <div>
-                <div className="hero-seal-title">Global Halal Assurance</div>
-                <div className="hero-seal-sub">Accredited Authority · UK</div>
+                <div className="hero-seal-title">{t("home.ui.sealTitle")}</div>
+                <div className="hero-seal-sub">{t("home.ui.sealSub")}</div>
               </div>
             </div>
 

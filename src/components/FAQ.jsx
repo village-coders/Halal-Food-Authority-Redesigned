@@ -33,7 +33,7 @@ export default function FAQ() {
     <section className="faq">
       <div className="container">
         <div className="faq-header">
-          <span className="section-eyebrow centered">Knowledge Base</span>
+          <span className="section-eyebrow centered">{t("home.ui.faqEyebrow")}</span>
           <h2 className="faq-main-title">{t("home.faq.title")}</h2>
           <div className="title-underline" />
           <p className="faq-subtitle">{t("home.faq.subtitle")}</p>

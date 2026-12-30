@@ -6,11 +6,16 @@ import mosque from "../assets/mosque.webp";
 export default function About() {
   const { t } = useTranslation();
 
-  const pillars = [
-    { icon: <ShieldCheck size={20} className="about-pillar-icon" />, title: "Independent Audits" },
-    { icon: <Globe2 size={20} className="about-pillar-icon" />, title: "Global Recognition" },
-    { icon: <Scale size={20} className="about-pillar-icon" />, title: "Scholarly Governance" },
+  const pillarTitles = t("home.ui.aboutPillars", { returnObjects: true });
+  const pillarIcons = [
+    <ShieldCheck key="s" size={20} className="about-pillar-icon" />,
+    <Globe2 key="g" size={20} className="about-pillar-icon" />,
+    <Scale key="sc" size={20} className="about-pillar-icon" />,
   ];
+  const pillars = (Array.isArray(pillarTitles) ? pillarTitles : []).map((title, idx) => ({
+    icon: pillarIcons[idx],
+    title,
+  }));
 
   return (
     <section className="about">
@@ -22,7 +27,7 @@ export default function About() {
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
         >
-          <span className="section-eyebrow centered">Heritage &amp; Integrity</span>
+          <span className="section-eyebrow centered">{t("home.ui.aboutEyebrow")}</span>
           <h2 className="about-title">{t("home.about.title")}</h2>
         </motion.div>
 
@@ -57,7 +62,7 @@ export default function About() {
             <img loading="lazy" src={mosque} alt="Mosque at sunset" />
             <div className="about-float-badge">
               <span className="about-float-num">30+</span>
-              <span className="about-float-label">Years of Halal Excellence</span>
+              <span className="about-float-label">{t("home.ui.aboutBadgeLabel")}</span>
             </div>
           </motion.div>
         </div>

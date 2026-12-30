@@ -213,6 +213,41 @@
     }
   },
   "home": {
+    "ui": {
+      "utilityPill": "Il principale ente di certificazione Halal del Regno Unito",
+      "utilitySub": "Accreditato a livello internazionale dal 1994 · Londra, Regno Unito",
+      "heroBadge": "Fondata nel 1994 · Regno Unito",
+      "sealTitle": "Garanzia Halal Globale",
+      "sealSub": "Ente Accreditato · Regno Unito",
+      "sealCredentials": [
+        "Audit islamici e tecnici indipendenti",
+        "Riconosciuto in tutto il Consiglio di Cooperazione del Golfo (GCC), Indonesia, Malesia ed Europa",
+        "Alimenti, Bevande, Cosmetici, Farmaceutica e Imballaggi",
+        "Allineato agli standard OIC/SMIIC, GSO e ISO"
+      ],
+      "aboutEyebrow": "Tradizione e Integrità",
+      "aboutBadgeLabel": "Anni di Eccellenza Halal",
+      "aboutPillars": [
+        "Audit Indipendenti",
+        "Riconoscimento Globale",
+        "Governance Religiosa"
+      ],
+      "servicesEyebrow": "Ambito di Certificazione",
+      "manualEyebrow": "Standard Ufficiali",
+      "partnersEyebrow": "Riconoscimento Globale",
+      "partnersTitle": "Accreditamenti e Partner Internazionali",
+      "faqEyebrow": "Centro di Conoscenza",
+      "newsEyebrow": "Stampa e Approfondimenti",
+      "newsBadges": [
+        "Clienti Certificati",
+        "Comunicato Stampa",
+        "Commercio Globale"
+      ],
+      "referenceEyebrow": "Conformità Globale",
+      "footerCtaEyebrow": "Inizia la tua certificazione",
+      "footerCtaTitle": "Pronto a certificare i tuoi prodotti a livello globale?",
+      "footerCtaDesc": "Collabora con l'ente di certificazione Halal più affidabile del Regno Unito per accedere ai mercati internazionali con sicurezza."
+    },
     "nav": {
       "home": "Home",
       "about": "Chi siamo",

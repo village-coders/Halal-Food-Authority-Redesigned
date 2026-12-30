@@ -31,6 +31,13 @@ export default function NavBar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = isOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isOpen]);
+
   const policyPaths = [
     "fee-policy",
     "complaints-committee",
@@ -75,9 +82,9 @@ export default function NavBar() {
         <div className="container top-utility-inner">
           <div className="top-utility-left">
             <ShieldCheck size={14} color="#DFC07A" />
-            <span className="top-utility-pill">UK&apos;s Leading Halal Certification Body</span>
+            <span className="top-utility-pill">{t("home.ui.utilityPill")}</span>
             <span className="top-utility-sep">·</span>
-            <span>Internationally Accredited Since 1994 · London, United Kingdom</span>
+            <span>{t("home.ui.utilitySub")}</span>
           </div>
           <div className="top-utility-right">
             <a href="tel:+442084467127">
@@ -99,6 +106,14 @@ export default function NavBar() {
               <img loading="lazy" src={logo} alt="Halal Food Authority Logo" />
             </Link>
           </div>
+
+          {isOpen && (
+            <div
+              className="mobile-nav-backdrop"
+              onClick={closeMenu}
+              aria-hidden="true"
+            />
+          )}
 
           <nav className={isOpen ? "nav-links open" : "nav-links"} aria-label="Primary Navigation">
             <NavLink onClick={closeMenu} to={`/${currentLang}`} end className={({ isActive }) => (isActive ? "active" : "")}>

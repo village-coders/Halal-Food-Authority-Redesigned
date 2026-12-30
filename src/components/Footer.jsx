@@ -17,11 +17,9 @@ export default function Footer() {
         {/* Executive Pre-Footer CTA */}
         <div className="footer-cta-banner">
           <div className="footer-cta-text">
-            <span className="section-eyebrow light">Begin Your Certification</span>
-            <h3>Ready to Certify Your Products Globally?</h3>
-            <p>
-              Partner with the UK&apos;s most trusted Halal certification authority to unlock international markets with confidence.
-            </p>
+            <span className="section-eyebrow light">{t("home.ui.footerCtaEyebrow")}</span>
+            <h3>{t("home.ui.footerCtaTitle")}</h3>
+            <p>{t("home.ui.footerCtaDesc")}</p>
           </div>
           <div className="footer-cta-actions">
             <a

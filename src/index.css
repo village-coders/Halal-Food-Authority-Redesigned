@@ -56,6 +56,7 @@
 html {
   scroll-behavior: smooth;
   background-color: var(--ivory-50);
+  overflow-x: clip;
 }
 
 body {
@@ -64,7 +65,7 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Custom subtle scrollbar */
