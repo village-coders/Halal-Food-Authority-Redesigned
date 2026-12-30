@@ -2546,13 +2546,37 @@ nav a.active {
    14. POLICIES, TERMINATION & EDITORIAL CONTENT PAGES
    ========================================================================== */
 .termination-sec {
-  padding: 72px 48px;
+  padding: 64px 48px;
   margin: 56px auto 80px;
   background: var(--white);
   border-radius: var(--radius-xl);
   border: 1px solid rgba(11, 50, 38, 0.08);
   box-shadow: var(--shadow-sm);
   max-width: 1040px;
+}
+
+.termination-sec.find-more-halal {
+  padding: 64px 48px;
+  background: var(--white);
+}
+
+.termination-sec img,
+.events img {
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: var(--radius-md);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.termination-sec iframe {
+  width: 100% !important;
+  aspect-ratio: 16 / 9;
+  height: auto !important;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: block;
 }
 
 .termination-sec h2 {
@@ -2882,6 +2906,14 @@ nav a.active {
 .pagination a:hover {
   background: var(--emerald-800);
   color: var(--white);
+}
+
+.pagination a:empty {
+  visibility: hidden;
+  pointer-events: none;
+  padding: 0;
+  margin: 0;
+  background: transparent;
 }
 
 .find-more-halal {
@@ -3656,9 +3688,10 @@ nav a.active {
     padding: 64px 18px;
   }
 
-  .termination-sec {
-    padding: 32px 20px;
-    margin: 28px 14px 48px;
+  .termination-sec,
+  .termination-sec.find-more-halal {
+    padding: 30px 18px;
+    margin: 24px 14px 44px;
     border-radius: var(--radius-lg);
     overflow-wrap: break-word;
   }

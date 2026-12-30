@@ -20,7 +20,7 @@ const MuslimExpo = () => {
 
 
             <div style={{display: "flex", alignItems: "center", justifyContent: "center", margin: "40px 0px", width: "100%"}}>
-                <img style={{width: "840px"}} src={expo} alt={t('muslimExpo.imageAlt')} />
+                <img style={{width: "100%", maxWidth: "840px"}} src={expo} alt={t('muslimExpo.imageAlt')} />
             </div>
 
             <p>

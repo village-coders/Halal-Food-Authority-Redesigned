@@ -6,7 +6,7 @@ const FoodAndBeverages = () => {
 
   return (
     <div className='cert-procedure '>
-        <section style={{background: "#F8F6F3"}} className="container termination-sec find-more-halal">
+        <section className="container termination-sec find-more-halal">
             <h2>{t('foodAndBeverages.content.heading')}</h2>
             <p>{t('foodAndBeverages.content.description')}</p>
             <div style={{display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", textAlign: "center"}}>

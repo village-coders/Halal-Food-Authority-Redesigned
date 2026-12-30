@@ -16,7 +16,7 @@ const OurClients = () => {
     };
 
   return (
-    <div className='cert-procedure container' style={{background: "#F5F5F5", paddingTop: "60px", paddingBottom: "60px"}}>
+    <div className='cert-procedure container' style={{ paddingTop: "36px", paddingBottom: "48px" }}>
         <section className="container termination-sec events pad">
             <div style={{marginBottom: "30px"}}>
                 <img src={pressRelease} alt="Press Release" />

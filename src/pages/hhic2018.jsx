@@ -22,7 +22,7 @@ const HHIC2018 = () => {
 
             <div style={{display: "flex", alignItems: "center", justifyContent: "center", margin: "40px 0px", width: "100%"}}>
                 <img 
-                    style={{width: "840px"}} 
+                    style={{width: "100%", maxWidth: "840px"}} 
                     src={hhic2018} 
                     alt={t('hhic2018.mainHeading')} 
                 />
