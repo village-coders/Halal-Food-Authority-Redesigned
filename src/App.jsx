@@ -17,8 +17,10 @@ import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 import PageSeo from "./components/PageSeo";
+import { HeroContentProvider } from "./context/HeroContentContext";
 
 // Lazy-loaded routes for optimal Core Web Vitals (smaller initial JS bundle)
+const AdminPage = lazy(() => import("./pages/AdminPage"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const CertificationProcedure = lazy(() => import("./pages/CertificationProcedure"));
 const TerminationProcedure = lazy(() => import("./pages/TerminationProcedure"));
@@ -121,20 +123,33 @@ function App() {
 
   return (
     <HelmetProvider>
-      <Router>
-        <ScrollToTop />
-        <GlobalSeo />
-        <Routes>
-          {/* Redirect root to browser language */}
-          <Route path="/" element={<Navigate to={`/${detectedLang}`} replace />} />
+      <HeroContentProvider>
+        <Router>
+          <ScrollToTop />
+          <GlobalSeo />
+          <Routes>
+            {/* Standalone secured Admin Portal */}
+            <Route
+              path="/admin"
+              element={
+                <Suspense fallback={<div style={{ minHeight: "100vh", background: "#062119" }} />}>
+                  <AdminPage />
+                </Suspense>
+              }
+            />
+            <Route path="/:lng/admin" element={<Navigate to="/admin" replace />} />
 
-          {/* All routes prefixed with language */}
-          <Route path="/:lng/*" element={<MainContent />} />
+            {/* Redirect root to browser language */}
+            <Route path="/" element={<Navigate to={`/${detectedLang}`} replace />} />
 
-          {/* Catch-all: preserve path and prepend detected language */}
-          <Route path="*" element={<SmartRedirect />} />
-        </Routes>
-      </Router>
+            {/* All routes prefixed with language */}
+            <Route path="/:lng/*" element={<MainContent />} />
+
+            {/* Catch-all: preserve path and prepend detected language */}
+            <Route path="*" element={<SmartRedirect />} />
+          </Routes>
+        </Router>
+      </HeroContentProvider>
     </HelmetProvider>
   );
 }

@@ -3,12 +3,15 @@ import { Link, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, ShieldCheck, Globe2, Award, CheckCircle2 } from "lucide-react";
 import sealLogo from "../assets/imgi_19_Green-logo.png";
+import { resolveHeroFields, useHeroContent } from "../context/heroContext";
 
 export default function Hero() {
   const { t, i18n } = useTranslation();
   const { lng } = useParams();
+  const { heroRecord } = useHeroContent();
 
   const currentLang = lng ?? i18n.resolvedLanguage ?? "en";
+  const hero = resolveHeroFields(heroRecord, currentLang, t);
 
   const sealTexts = t("home.ui.sealCredentials", { returnObjects: true });
   const sealIcons = [
@@ -42,7 +45,7 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.72, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
             >
-              {t("home.hero.title")}
+              {hero.title}
             </motion.h1>
 
             <motion.p
@@ -50,7 +53,7 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.72, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
             >
-              {t("home.hero.description")}
+              {hero.description}
             </motion.p>
 
             <motion.div
@@ -112,20 +115,20 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.32, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="stat-item">
-            <strong>{t("home.hero.stats.clients.number")}</strong>
-            <span>{t("home.hero.stats.clients.text")}</span>
+            <strong>{hero.stats.clients.number}</strong>
+            <span>{hero.stats.clients.text}</span>
           </div>
           <div className="stat-item">
-            <strong>{t("home.hero.stats.products.number")}</strong>
-            <span>{t("home.hero.stats.products.text")}</span>
+            <strong>{hero.stats.products.number}</strong>
+            <span>{hero.stats.products.text}</span>
           </div>
           <div className="stat-item">
-            <strong>{t("home.hero.stats.certificates.number")}</strong>
-            <span>{t("home.hero.stats.certificates.text")}</span>
+            <strong>{hero.stats.certificates.number}</strong>
+            <span>{hero.stats.certificates.text}</span>
           </div>
           <div className="stat-item">
-            <strong>{t("home.hero.stats.recognition.number")}</strong>
-            <span>{t("home.hero.stats.recognition.text")}</span>
+            <strong>{hero.stats.recognition.number}</strong>
+            <span>{hero.stats.recognition.text}</span>
           </div>
         </motion.div>
       </div>
