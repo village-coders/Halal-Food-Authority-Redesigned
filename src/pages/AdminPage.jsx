@@ -59,7 +59,7 @@ export default function AdminPage() {
 
   const [checkingSession, setCheckingSession] = useState(true);
   const [session, setSession] = useState(null);
-  const [authConfigured, setAuthConfigured] = useState(true);
+  const [serviceUnavailable, setServiceUnavailable] = useState(false);
   const [storageMode, setStorageMode] = useState("local-file");
 
   // Login form state
@@ -128,12 +128,11 @@ export default function AdminPage() {
             expiresAt: json.expiresAt,
           });
           setStorageMode(json.storageMode || "default");
+          setServiceUnavailable(false);
           await loadHeroContent();
-        } else {
-          setAuthConfigured(json.authConfigured !== false);
         }
       } catch {
-        if (active) setAuthConfigured(false);
+        if (active) setServiceUnavailable(true);
       } finally {
         if (active) setCheckingSession(false);
       }
@@ -290,13 +289,11 @@ export default function AdminPage() {
               headline, description, and key statistics.
             </p>
 
-            {!authConfigured && (
+            {serviceUnavailable && (
               <div className="admin-alert warning" style={{ marginBottom: 18 }}>
                 <AlertCircle size={18} />
                 <span>
-                  Admin credentials are not configured in environment variables yet.
-                  Add <code>ADMIN_USERNAME</code>, <code>ADMIN_PASSWORD_HASH</code>,
-                  and <code>ADMIN_SESSION_SECRET</code>.
+                  Sign-in is temporarily unavailable. Please try again later.
                 </span>
               </div>
             )}
@@ -354,7 +351,7 @@ export default function AdminPage() {
               <button
                 type="submit"
                 className="admin-submit-btn"
-                disabled={loginLoading || !authConfigured}
+                disabled={loginLoading}
               >
                 {loginLoading ? (
                   <>

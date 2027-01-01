@@ -21,10 +21,7 @@ export async function POST(request) {
     if (!cfg.configured) {
       console.error("Admin login attempted while ADMIN_* environment variables are not configured.");
       return Response.json(
-        {
-          error:
-            "Admin authentication is not configured yet. Set ADMIN_USERNAME, ADMIN_PASSWORD_HASH, and ADMIN_SESSION_SECRET in environment variables.",
-        },
+        { error: "Sign-in is temporarily unavailable. Please try again later." },
         { status: 503 }
       );
     }

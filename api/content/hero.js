@@ -44,11 +44,9 @@ export async function PUT(request) {
 
     const redisCfg = getUpstashConfig(process.env);
     if (!redisCfg.configured) {
+      console.error("Hero PUT attempted while Upstash Redis is not configured.");
       return Response.json(
-        {
-          error:
-            "Persistent cloud storage is not connected yet. Add Upstash Redis from Vercel Marketplace to save live edits in production.",
-        },
+        { error: "Unable to save changes right now. Please contact the site administrator." },
         { status: 503 }
       );
     }

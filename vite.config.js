@@ -136,8 +136,9 @@ function localAdminApiPlugin() {
             }
             const cfg = getAuthConfig(process.env)
             if (!cfg.configured) {
+              console.error('[local-admin-api] ADMIN_* env vars missing. Run: node scripts/generate-admin-hash.js --write-env')
               return sendJson(res, 503, {
-                error: 'Admin auth not configured. Run: node scripts/generate-admin-hash.js --write-env',
+                error: 'Sign-in is temporarily unavailable. Please try again later.',
               })
             }
             const ip = getClientIp(req.headers)
@@ -188,14 +189,10 @@ function localAdminApiPlugin() {
 
           // GET /api/auth/me
           if (pathname === '/api/auth/me' && req.method === 'GET') {
-            const authCfg = getAuthConfig(process.env)
             const redisCfg = getUpstashConfig(process.env)
             const session = getSessionFromHeaders(req.headers, process.env)
             if (!session) {
-              return sendJson(res, 200, {
-                authenticated: false,
-                authConfigured: authCfg.configured,
-              })
+              return sendJson(res, 200, { authenticated: false })
             }
             return sendJson(res, 200, {
               authenticated: true,

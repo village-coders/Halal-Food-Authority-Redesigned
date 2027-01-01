@@ -1,18 +1,14 @@
-import { getAuthConfig, getSessionFromHeaders } from "../../server/auth.js";
+import { getSessionFromHeaders } from "../../server/auth.js";
 import { getUpstashConfig } from "../../server/heroSchema.js";
 
 export async function GET(request) {
   try {
-    const authCfg = getAuthConfig(process.env);
     const redisCfg = getUpstashConfig(process.env);
     const session = getSessionFromHeaders(request.headers, process.env);
 
     if (!session) {
       return Response.json(
-        {
-          authenticated: false,
-          authConfigured: authCfg.configured,
-        },
+        { authenticated: false },
         { status: 200, headers: { "Cache-Control": "no-store" } }
       );
     }
