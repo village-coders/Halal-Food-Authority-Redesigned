@@ -17,6 +17,7 @@ import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 import PageSeo from "./components/PageSeo";
+import VisitorTracker from "./components/VisitorTracker";
 import { HeroContentProvider } from "./context/HeroContentContext";
 
 // Lazy-loaded routes for optimal Core Web Vitals (smaller initial JS bundle)
@@ -126,6 +127,7 @@ function App() {
       <HeroContentProvider>
         <Router>
           <ScrollToTop />
+          <VisitorTracker />
           <GlobalSeo />
           <Routes>
             {/* Standalone secured Admin Portal */}

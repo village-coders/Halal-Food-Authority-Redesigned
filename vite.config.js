@@ -24,6 +24,19 @@ import {
   translateHeroWithGemini,
   validateHeroInput,
 } from './server/heroSchema.js'
+import {
+  buildVisitorSummary,
+  checkTrackRateLimit,
+  getVisitorIp,
+  isBotUserAgent,
+  MAX_VISITOR_RECORDS,
+  mergeVisitorRecord,
+  redisClearVisitors,
+  redisGetVisitors,
+  redisRecordVisit,
+  resolveVisitorLocation,
+  validateTrackPayload,
+} from './server/visitors.js'
 
 function loadDotEnvIntoProcess() {
   const envPath = path.resolve(process.cwd(), '.env')
@@ -76,6 +89,32 @@ function sendJson(res, status, data, extraHeaders = {}) {
 
 function localAdminApiPlugin() {
   const enLocalePath = path.resolve(process.cwd(), 'src', 'locales', 'en.json')
+  const localVisitorsPath = path.resolve(process.cwd(), 'server', '.local-visitors.json')
+
+  function readLocalVisitorsStore() {
+    try {
+      if (!fs.existsSync(localVisitorsPath)) return { records: {}, totalHits: 0 }
+      const parsed = JSON.parse(fs.readFileSync(localVisitorsPath, 'utf8'))
+      return {
+        records: parsed?.records && typeof parsed.records === 'object' ? parsed.records : {},
+        totalHits: Number(parsed?.totalHits || 0) || 0,
+      }
+    } catch {
+      return { records: {}, totalHits: 0 }
+    }
+  }
+
+  function writeLocalVisitorsStore(store) {
+    const entries = Object.entries(store.records)
+      .sort((a, b) => (b[1]?.lastSeenMs || 0) - (a[1]?.lastSeenMs || 0))
+      .slice(0, MAX_VISITOR_RECORDS)
+    const trimmed = Object.fromEntries(entries)
+    fs.writeFileSync(
+      localVisitorsPath,
+      JSON.stringify({ records: trimmed, totalHits: store.totalHits }, null, 2),
+      'utf8'
+    )
+  }
 
   function readLocalHeroRecord() {
     try {
@@ -265,6 +304,83 @@ function localAdminApiPlugin() {
               translatedLanguages: ['en'],
               autoTranslateTriggered: true,
             })
+          }
+
+          // POST /api/analytics/track
+          if (pathname === '/api/analytics/track' && req.method === 'POST') {
+            if (!isSameOrigin(req.headers)) {
+              return sendJson(res, 403, { error: 'Invalid origin.' })
+            }
+            const userAgent = req.headers['user-agent'] || ''
+            if (isBotUserAgent(userAgent)) {
+              return sendJson(res, 200, { ok: true })
+            }
+            const ip = getVisitorIp(req.headers, req.socket?.remoteAddress || '')
+            if (!checkTrackRateLimit(ip)) {
+              return sendJson(res, 429, { ok: false })
+            }
+            let body
+            try {
+              body = await readJsonBody(req)
+            } catch {
+              return sendJson(res, 400, { error: 'Invalid JSON.' })
+            }
+            const validated = validateTrackPayload(body)
+            if (validated.skip) return sendJson(res, 200, { ok: true })
+            if (validated.error) return sendJson(res, 400, { error: validated.error })
+
+            const location = await resolveVisitorLocation(req.headers, ip)
+            const redisCfg = getUpstashConfig(process.env)
+            if (redisCfg.configured) {
+              await redisRecordVisit(validated.data, ip, location, userAgent, process.env)
+              return sendJson(res, 200, { ok: true })
+            }
+
+            const store = readLocalVisitorsStore()
+            const existing = store.records[validated.data.visitorId] || null
+            const updated = mergeVisitorRecord(existing, validated.data, ip, location, userAgent)
+            if (updated) {
+              store.records[validated.data.visitorId] = updated
+              if (validated.data.eventType === 'pageview' || !existing) {
+                store.totalHits += 1
+              }
+              writeLocalVisitorsStore(store)
+            }
+            return sendJson(res, 200, { ok: true })
+          }
+
+          // GET /api/analytics/visitors (Admin only)
+          if (pathname === '/api/analytics/visitors' && req.method === 'GET') {
+            const session = getSessionFromHeaders(req.headers, process.env)
+            if (!session) {
+              return sendJson(res, 401, { error: 'Authentication required.' })
+            }
+            const redisCfg = getUpstashConfig(process.env)
+            if (redisCfg.configured) {
+              const payload = await redisGetVisitors(process.env)
+              return sendJson(res, 200, { ...payload, storageMode: 'redis' })
+            }
+            const store = readLocalVisitorsStore()
+            const payload = buildVisitorSummary(Object.values(store.records), store.totalHits)
+            return sendJson(res, 200, { ...payload, storageMode: 'local-file' })
+          }
+
+          // DELETE /api/analytics/visitors (Admin only)
+          if (pathname === '/api/analytics/visitors' && req.method === 'DELETE') {
+            if (!isSameOrigin(req.headers)) {
+              return sendJson(res, 403, { error: 'Invalid request origin.' })
+            }
+            const session = getSessionFromHeaders(req.headers, process.env)
+            if (!session) {
+              return sendJson(res, 401, { error: 'Authentication required.' })
+            }
+            const redisCfg = getUpstashConfig(process.env)
+            if (redisCfg.configured) {
+              await redisClearVisitors(process.env)
+              return sendJson(res, 200, { ok: true, storageMode: 'redis' })
+            }
+            writeLocalVisitorsStore({ records: {}, totalHits: 0 })
+            return sendJson(res, 200, { ok: true, storageMode: 'local-file' })
           }
 
           return sendJson(res, 404, { error: 'API route not found.' })
