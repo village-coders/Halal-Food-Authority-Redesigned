@@ -32,9 +32,13 @@ export async function GET(request) {
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
   } catch (err) {
-    logMongoError("Analytics visitors GET", err);
+    const classified = logMongoError("Analytics visitors GET", err);
     return Response.json(
-      { error: "Unable to load visitor activity right now." },
+      {
+        error: "Unable to load visitor activity right now.",
+        code: classified.code,
+        detail: classified.hint,
+      },
       { status: 503, headers: { "Cache-Control": "no-store" } }
     );
   }

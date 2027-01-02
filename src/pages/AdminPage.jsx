@@ -210,7 +210,18 @@ export default function AdminPage() {
         return;
       }
       if (!res.ok) {
-        setVisitorsError("Unable to load visitor activity right now.");
+        let msg = "Unable to load visitor activity right now.";
+        try {
+          const errJson = await res.json();
+          if (errJson?.detail) {
+            msg = `${errJson.error || msg} (${errJson.detail})`;
+          } else if (errJson?.error) {
+            msg = errJson.error;
+          }
+        } catch {
+          // Keep default message
+        }
+        setVisitorsError(msg);
         return;
       }
       const json = await res.json();

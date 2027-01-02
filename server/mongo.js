@@ -25,21 +25,50 @@ export function isMongoConfigured(env = process.env) {
   return getMongoConfig(env).configured;
 }
 
+export function classifyMongoError(err) {
+  const name = err?.name || "Error";
+  const message = err?.message || String(err);
+  const code = err?.code || "";
+
+  if (/Invalid scheme|MongoParseError|Invalid connection string|URI must/i.test(name + " " + message)) {
+    return {
+      code: "DB_INVALID_URI",
+      hint: "The database connection string format looks invalid (check for extra spaces or a duplicated prefix).",
+    };
+  }
+  if (/auth|AuthenticationFailed|bad auth/i.test(message) || code === 8000 || code === 18) {
+    return {
+      code: "DB_AUTH_FAILED",
+      hint: "Database authentication failed — verify the database username and password in Atlas.",
+    };
+  }
+  if (/ENOTFOUND|querySrv|EAI_AGAIN/i.test(message)) {
+    return {
+      code: "DB_DNS_ERROR",
+      hint: "Could not resolve the database cluster hostname — check the host address.",
+    };
+  }
+  if (/ServerSelection|timed out|SSL|TLS|ECONNREFUSED|whitelist|alert number 80/i.test(name + " " + message)) {
+    return {
+      code: "DB_NETWORK_BLOCKED",
+      hint: "Database connection was blocked or timed out — allow 0.0.0.0/0 in MongoDB Atlas Network Access.",
+    };
+  }
+  return {
+    code: "DB_UNAVAILABLE",
+    hint: "Temporary database error. Please check server logs and try again.",
+  };
+}
+
 export function logMongoError(context, err) {
   const name = err?.name || "Error";
   const message = err?.message || String(err);
   const code = err?.code || "";
-  let hint = "Check MONGODB_URI and Vercel server logs.";
-
-  if (/auth|AuthenticationFailed|bad auth/i.test(message) || code === 8000 || code === 18) {
-    hint = "MongoDB authentication failed — double-check username/password and URL-encode special characters.";
-  } else if (/ENOTFOUND|querySrv|EAI_AGAIN/i.test(message)) {
-    hint = "MongoDB DNS lookup failed — double-check the cluster hostname in MONGODB_URI.";
-  } else if (/ServerSelection|timed out|SSL|TLS|ECONNREFUSED|whitelist/i.test(name + " " + message)) {
-    hint = "MongoDB connection blocked or timed out — ensure Atlas Network Access allows 0.0.0.0/0.";
-  }
-
-  console.error(`[MongoDB] ${context}: ${name} (${code || "no-code"}) - ${message} | Hint: ${hint}`);
+  const classified = classifyMongoError(err);
+  console.error(
+    `[MongoDB] ${context}: ${name} (${code || "no-code"}) [${classified.code}] - ${message} | Hint: ${classified.hint}`
+  );
+  return classified;
 }
 
 const GLOBAL_KEY = "__hfaMongoClientPromise";
