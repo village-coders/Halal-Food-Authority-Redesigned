@@ -18,9 +18,9 @@ import {
   verifyCredentials,
 } from './server/auth.js'
 import {
-  getUpstashConfig,
-  redisGetHero,
-  redisSetHero,
+  isMongoConfigured,
+  mongoGetHero,
+  mongoSetHero,
   translateHeroWithGemini,
   validateHeroInput,
 } from './server/heroSchema.js'
@@ -31,9 +31,9 @@ import {
   isBotUserAgent,
   MAX_VISITOR_RECORDS,
   mergeVisitorRecord,
-  redisClearVisitors,
-  redisGetVisitors,
-  redisRecordVisit,
+  mongoClearVisitors,
+  mongoGetVisitors,
+  mongoRecordVisit,
   resolveVisitorLocation,
   validateTrackPayload,
 } from './server/visitors.js'
@@ -228,7 +228,6 @@ function localAdminApiPlugin() {
 
           // GET /api/auth/me
           if (pathname === '/api/auth/me' && req.method === 'GET') {
-            const redisCfg = getUpstashConfig(process.env)
             const session = getSessionFromHeaders(req.headers, process.env)
             if (!session) {
               return sendJson(res, 200, { authenticated: false })
@@ -237,16 +236,15 @@ function localAdminApiPlugin() {
               authenticated: true,
               username: session.username,
               expiresAt: session.expiresAt,
-              storageMode: redisCfg.configured ? 'redis' : 'local-file',
+              storageMode: isMongoConfigured(process.env) ? 'mongodb' : 'local-file',
             })
           }
 
           // GET /api/content/hero
           if (pathname === '/api/content/hero' && req.method === 'GET') {
-            const redisCfg = getUpstashConfig(process.env)
-            if (redisCfg.configured) {
-              const record = await redisGetHero(process.env)
-              return sendJson(res, 200, { data: record, storageMode: 'redis' })
+            if (isMongoConfigured(process.env)) {
+              const record = await mongoGetHero(process.env)
+              return sendJson(res, 200, { data: record, storageMode: 'mongodb' })
             }
             return sendJson(res, 200, { data: readLocalHeroRecord(), storageMode: 'local-file' })
           }
@@ -271,8 +269,7 @@ function localAdminApiPlugin() {
               return sendJson(res, 400, { error: validated.error })
             }
 
-            const redisCfg = getUpstashConfig(process.env)
-            if (redisCfg.configured) {
+            if (isMongoConfigured(process.env)) {
               const translatedContent = await translateHeroWithGemini(validated.data, process.env)
               const record = {
                 content: translatedContent,
@@ -280,11 +277,11 @@ function localAdminApiPlugin() {
                 updatedAt: new Date().toISOString(),
                 updatedBy: session.username,
               }
-              await redisSetHero(record, process.env)
+              await mongoSetHero(record, process.env)
               return sendJson(res, 200, {
                 ok: true,
                 data: record,
-                storageMode: 'redis',
+                storageMode: 'mongodb',
                 translatedLanguages: Object.keys(translatedContent),
               })
             }
@@ -330,9 +327,8 @@ function localAdminApiPlugin() {
             if (validated.error) return sendJson(res, 400, { error: validated.error })
 
             const location = await resolveVisitorLocation(req.headers, ip)
-            const redisCfg = getUpstashConfig(process.env)
-            if (redisCfg.configured) {
-              await redisRecordVisit(validated.data, ip, location, userAgent, process.env)
+            if (isMongoConfigured(process.env)) {
+              await mongoRecordVisit(validated.data, ip, location, userAgent, process.env)
               return sendJson(res, 200, { ok: true })
             }
 
@@ -355,10 +351,9 @@ function localAdminApiPlugin() {
             if (!session) {
               return sendJson(res, 401, { error: 'Authentication required.' })
             }
-            const redisCfg = getUpstashConfig(process.env)
-            if (redisCfg.configured) {
-              const payload = await redisGetVisitors(process.env)
-              return sendJson(res, 200, { ...payload, storageMode: 'redis' })
+            if (isMongoConfigured(process.env)) {
+              const payload = await mongoGetVisitors(process.env)
+              return sendJson(res, 200, { ...payload, storageMode: 'mongodb' })
             }
             const store = readLocalVisitorsStore()
             const payload = buildVisitorSummary(Object.values(store.records), store.totalHits)
@@ -374,10 +369,9 @@ function localAdminApiPlugin() {
             if (!session) {
               return sendJson(res, 401, { error: 'Authentication required.' })
             }
-            const redisCfg = getUpstashConfig(process.env)
-            if (redisCfg.configured) {
-              await redisClearVisitors(process.env)
-              return sendJson(res, 200, { ok: true, storageMode: 'redis' })
+            if (isMongoConfigured(process.env)) {
+              await mongoClearVisitors(process.env)
+              return sendJson(res, 200, { ok: true, storageMode: 'mongodb' })
             }
             writeLocalVisitorsStore({ records: {}, totalHits: 0 })
             return sendJson(res, 200, { ok: true, storageMode: 'local-file' })

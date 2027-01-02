@@ -1,9 +1,8 @@
 import { getSessionFromHeaders } from "../../server/auth.js";
-import { getUpstashConfig } from "../../server/heroSchema.js";
+import { isMongoConfigured } from "../../server/mongo.js";
 
 export async function GET(request) {
   try {
-    const redisCfg = getUpstashConfig(process.env);
     const session = getSessionFromHeaders(request.headers, process.env);
 
     if (!session) {
@@ -18,7 +17,7 @@ export async function GET(request) {
         authenticated: true,
         username: session.username,
         expiresAt: session.expiresAt,
-        storageMode: redisCfg.configured ? "redis" : "unconfigured",
+        storageMode: isMongoConfigured(process.env) ? "mongodb" : "unconfigured",
       },
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );

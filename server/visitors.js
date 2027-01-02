@@ -1,11 +1,11 @@
-import { getUpstashConfig } from "./heroSchema.js";
+import { getMongoDb } from "./mongo.js";
 
-export const VISITORS_HASH_KEY = "hfa:visitors:records";
-export const VISITORS_SEEN_KEY = "hfa:visitors:lastseen";
-export const VISITORS_HITS_KEY = "hfa:visitors:total_hits";
+export const VISITORS_COLLECTION = "visitors";
+export const ANALYTICS_META_COLLECTION = "analytics_meta";
+export const ANALYTICS_COUNTERS_ID = "counters";
 
 export const ACTIVE_WINDOW_MS = 2 * 60 * 1000; // 2 minutes = currently viewing
-export const MAX_VISITOR_RECORDS = 500;
+export const MAX_VISITOR_RECORDS = 2000;
 const MAX_PAGES_PER_VISITOR = 10;
 
 // In-memory rate limit & geo lookup cache (best-effort per instance)
@@ -332,104 +332,53 @@ export function buildVisitorSummary(records, totalHits = 0) {
   };
 }
 
-// ---------- Upstash Redis REST helpers ----------
-async function redisPipeline(commands, env = process.env) {
-  const cfg = getUpstashConfig(env);
-  if (!cfg.configured) throw new Error("UPSTASH_NOT_CONFIGURED");
-  const res = await fetch(`${cfg.url}/pipeline`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${cfg.token}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(commands),
-  });
-  if (!res.ok) {
-    throw new Error(`Redis pipeline failed (${res.status})`);
-  }
-  return res.json();
-}
-
-export async function redisRecordVisit(payload, ip, location, userAgent, env = process.env) {
+// ---------- MongoDB helpers ----------
+export async function mongoRecordVisit(payload, ip, location, userAgent, env = process.env) {
+  const db = await getMongoDb(env);
+  const col = db.collection(VISITORS_COLLECTION);
   const nowMs = Date.now();
-  const [getRes] = await redisPipeline(
-    [["HGET", VISITORS_HASH_KEY, payload.visitorId]],
-    env
-  );
-  let existing = null;
-  if (getRes?.result) {
-    try {
-      existing = JSON.parse(getRes.result);
-    } catch {
-      existing = null;
-    }
-  }
 
+  const existing = await col.findOne({ _id: payload.visitorId });
   const updated = mergeVisitorRecord(existing, payload, ip, location, userAgent, nowMs);
   if (!updated) return null;
 
-  const commands = [
-    ["HSET", VISITORS_HASH_KEY, payload.visitorId, JSON.stringify(updated)],
-    ["ZADD", VISITORS_SEEN_KEY, String(nowMs), payload.visitorId],
-  ];
-  if (payload.eventType === "pageview" || !existing) {
-    commands.push(["INCR", VISITORS_HITS_KEY]);
-  }
-  // Check cardinality and trim oldest beyond MAX_VISITOR_RECORDS
-  commands.push(["ZCARD", VISITORS_SEEN_KEY]);
+  await col.updateOne(
+    { _id: payload.visitorId },
+    { $set: updated },
+    { upsert: true }
+  );
 
-  const results = await redisPipeline(commands, env);
-  const cardResult = results[results.length - 1]?.result;
-  if (typeof cardResult === "number" && cardResult > MAX_VISITOR_RECORDS) {
-    const excess = cardResult - MAX_VISITOR_RECORDS;
-    const [oldIdsRes] = await redisPipeline(
-      [["ZRANGE", VISITORS_SEEN_KEY, "0", String(excess - 1)]],
-      env
+  if (payload.eventType === "pageview" || !existing) {
+    await db.collection(ANALYTICS_META_COLLECTION).updateOne(
+      { _id: ANALYTICS_COUNTERS_ID },
+      { $inc: { totalHits: 1 } },
+      { upsert: true }
     );
-    const oldIds = Array.isArray(oldIdsRes?.result) ? oldIdsRes.result : [];
-    if (oldIds.length > 0) {
-      await redisPipeline(
-        [
-          ["ZREM", VISITORS_SEEN_KEY, ...oldIds],
-          ["HDEL", VISITORS_HASH_KEY, ...oldIds],
-        ],
-        env
-      );
-    }
   }
 
   return updated;
 }
 
-export async function redisGetVisitors(env = process.env) {
-  const results = await redisPipeline(
-    [
-      ["HVALS", VISITORS_HASH_KEY],
-      ["GET", VISITORS_HITS_KEY],
-    ],
-    env
-  );
-  const rawValues = Array.isArray(results[0]?.result) ? results[0].result : [];
-  const totalHits = Number(results[1]?.result || 0) || 0;
-  const records = [];
-  for (const val of rawValues) {
-    try {
-      const parsed = typeof val === "string" ? JSON.parse(val) : val;
-      if (parsed?.visitorId) records.push(parsed);
-    } catch {
-      // Skip malformed entry
-    }
-  }
-  return buildVisitorSummary(records, totalHits);
+export async function mongoGetVisitors(env = process.env) {
+  const db = await getMongoDb(env);
+  const [docs, counterDoc] = await Promise.all([
+    db
+      .collection(VISITORS_COLLECTION)
+      .find({}, { projection: { _id: 0 } })
+      .sort({ lastSeenMs: -1 })
+      .limit(MAX_VISITOR_RECORDS)
+      .toArray(),
+    db.collection(ANALYTICS_META_COLLECTION).findOne({ _id: ANALYTICS_COUNTERS_ID }),
+  ]);
+
+  const totalHits = Number(counterDoc?.totalHits || 0) || 0;
+  return buildVisitorSummary(docs, totalHits);
 }
 
-export async function redisClearVisitors(env = process.env) {
-  await redisPipeline(
-    [
-      ["DEL", VISITORS_HASH_KEY],
-      ["DEL", VISITORS_SEEN_KEY],
-      ["DEL", VISITORS_HITS_KEY],
-    ],
-    env
-  );
+export async function mongoClearVisitors(env = process.env) {
+  const db = await getMongoDb(env);
+  await Promise.all([
+    db.collection(VISITORS_COLLECTION).deleteMany({}),
+    db.collection(ANALYTICS_META_COLLECTION).deleteMany({}),
+  ]);
 }

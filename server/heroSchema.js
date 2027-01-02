@@ -1,5 +1,10 @@
-export const HERO_REDIS_KEY = "hfa:hero:content";
+import { getMongoDb, isMongoConfigured } from "./mongo.js";
+
+export const HERO_COLLECTION = "site_content";
+export const HERO_DOC_ID = "hero";
 export const STAT_KEYS = ["clients", "products", "certificates", "recognition"];
+
+export { isMongoConfigured };
 
 const MAX_LENGTHS = {
   title: 120,
@@ -63,48 +68,33 @@ export function validateHeroInput(body) {
   };
 }
 
-export function getUpstashConfig(env = process.env) {
-  const url = (env.UPSTASH_REDIS_REST_URL || env.KV_REST_API_URL || "").trim().replace(/\/+$/, "");
-  const token = (env.UPSTASH_REDIS_REST_TOKEN || env.KV_REST_API_TOKEN || "").trim();
-  return { url, token, configured: Boolean(url && token) };
+export async function mongoGetHero(env = process.env) {
+  if (!isMongoConfigured(env)) return null;
+  const db = await getMongoDb(env);
+  const doc = await db.collection(HERO_COLLECTION).findOne({ _id: HERO_DOC_ID });
+  if (!doc) return null;
+  return {
+    content: doc.content || null,
+    applyToAllLanguages: Boolean(doc.applyToAllLanguages),
+    updatedAt: doc.updatedAt || null,
+    updatedBy: doc.updatedBy || "",
+  };
 }
 
-export async function redisGetHero(env = process.env) {
-  const cfg = getUpstashConfig(env);
-  if (!cfg.configured) return null;
-
-  const res = await fetch(`${cfg.url}/get/${encodeURIComponent(HERO_REDIS_KEY)}`, {
-    headers: { Authorization: `Bearer ${cfg.token}` },
-  });
-  if (!res.ok) {
-    throw new Error(`Redis read failed (${res.status})`);
-  }
-  const json = await res.json();
-  if (!json?.result) return null;
-  try {
-    return typeof json.result === "string" ? JSON.parse(json.result) : json.result;
-  } catch {
-    return null;
-  }
-}
-
-export async function redisSetHero(record, env = process.env) {
-  const cfg = getUpstashConfig(env);
-  if (!cfg.configured) {
-    throw new Error("UPSTASH_NOT_CONFIGURED");
-  }
-
-  const res = await fetch(`${cfg.url}/set/${encodeURIComponent(HERO_REDIS_KEY)}`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${cfg.token}`,
-      "Content-Type": "application/json",
+export async function mongoSetHero(record, env = process.env) {
+  const db = await getMongoDb(env);
+  await db.collection(HERO_COLLECTION).updateOne(
+    { _id: HERO_DOC_ID },
+    {
+      $set: {
+        content: record.content,
+        applyToAllLanguages: Boolean(record.applyToAllLanguages),
+        updatedAt: record.updatedAt,
+        updatedBy: record.updatedBy,
+      },
     },
-    body: JSON.stringify(JSON.stringify(record)),
-  });
-  if (!res.ok) {
-    throw new Error(`Redis write failed (${res.status})`);
-  }
+    { upsert: true }
+  );
   return record;
 }
 

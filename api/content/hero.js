@@ -1,25 +1,24 @@
 import { getSessionFromHeaders, isSameOrigin } from "../../server/auth.js";
 import {
-  getUpstashConfig,
-  redisGetHero,
-  redisSetHero,
+  isMongoConfigured,
+  mongoGetHero,
+  mongoSetHero,
   translateHeroWithGemini,
   validateHeroInput,
 } from "../../server/heroSchema.js";
 
 export async function GET() {
   try {
-    const cfg = getUpstashConfig(process.env);
-    if (!cfg.configured) {
+    if (!isMongoConfigured(process.env)) {
       return Response.json(
         { data: null, storageMode: "default" },
         { status: 200, headers: { "Cache-Control": "no-store" } }
       );
     }
 
-    const record = await redisGetHero(process.env);
+    const record = await mongoGetHero(process.env);
     return Response.json(
-      { data: record, storageMode: "redis" },
+      { data: record, storageMode: "mongodb" },
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
   } catch (err) {
@@ -42,9 +41,8 @@ export async function PUT(request) {
       return Response.json({ error: "Authentication required." }, { status: 401 });
     }
 
-    const redisCfg = getUpstashConfig(process.env);
-    if (!redisCfg.configured) {
-      console.error("Hero PUT attempted while Upstash Redis is not configured.");
+    if (!isMongoConfigured(process.env)) {
+      console.error("Hero PUT attempted while MONGODB_URI is not configured.");
       return Response.json(
         { error: "Unable to save changes right now. Please contact the site administrator." },
         { status: 503 }
@@ -72,13 +70,13 @@ export async function PUT(request) {
       updatedBy: session.username,
     };
 
-    await redisSetHero(record, process.env);
+    await mongoSetHero(record, process.env);
 
     return Response.json(
       {
         ok: true,
         data: record,
-        storageMode: "redis",
+        storageMode: "mongodb",
         translatedLanguages: Object.keys(translatedContent),
       },
       { status: 200, headers: { "Cache-Control": "no-store" } }

@@ -480,7 +480,7 @@ export default function AdminPage() {
 
   const activeStorageMode = activeTab === "visitors" ? visitorsStorageMode : storageMode;
   const storageBadge =
-    activeStorageMode === "redis"
+    activeStorageMode === "mongodb"
       ? { cls: "live", text: "Live Cloud Sync Connected" }
       : activeStorageMode === "local-file"
       ? { cls: "live", text: "Local Sync Active" }

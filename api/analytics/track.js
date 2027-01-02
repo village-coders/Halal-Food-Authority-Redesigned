@@ -1,10 +1,10 @@
 import { isSameOrigin } from "../../server/auth.js";
-import { getUpstashConfig } from "../../server/heroSchema.js";
+import { isMongoConfigured } from "../../server/mongo.js";
 import {
   checkTrackRateLimit,
   getVisitorIp,
   isBotUserAgent,
-  redisRecordVisit,
+  mongoRecordVisit,
   resolveVisitorLocation,
   validateTrackPayload,
 } from "../../server/visitors.js";
@@ -40,13 +40,12 @@ export async function POST(request) {
       return Response.json({ error: validated.error }, { status: 400 });
     }
 
-    const redisCfg = getUpstashConfig(process.env);
-    if (!redisCfg.configured) {
+    if (!isMongoConfigured(process.env)) {
       return Response.json({ ok: true }, { status: 200 });
     }
 
     const location = await resolveVisitorLocation(request.headers, ip);
-    await redisRecordVisit(validated.data, ip, location, userAgent, process.env);
+    await mongoRecordVisit(validated.data, ip, location, userAgent, process.env);
 
     return Response.json(
       { ok: true },

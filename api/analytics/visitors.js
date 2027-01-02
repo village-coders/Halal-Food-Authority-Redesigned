@@ -1,9 +1,9 @@
 import { getSessionFromHeaders, isSameOrigin } from "../../server/auth.js";
-import { getUpstashConfig } from "../../server/heroSchema.js";
+import { isMongoConfigured } from "../../server/mongo.js";
 import {
   buildVisitorSummary,
-  redisClearVisitors,
-  redisGetVisitors,
+  mongoClearVisitors,
+  mongoGetVisitors,
 } from "../../server/visitors.js";
 
 export async function GET(request) {
@@ -13,8 +13,7 @@ export async function GET(request) {
       return Response.json({ error: "Authentication required." }, { status: 401 });
     }
 
-    const redisCfg = getUpstashConfig(process.env);
-    if (!redisCfg.configured) {
+    if (!isMongoConfigured(process.env)) {
       return Response.json(
         {
           ...buildVisitorSummary([], 0),
@@ -24,11 +23,11 @@ export async function GET(request) {
       );
     }
 
-    const payload = await redisGetVisitors(process.env);
+    const payload = await mongoGetVisitors(process.env);
     return Response.json(
       {
         ...payload,
-        storageMode: "redis",
+        storageMode: "mongodb",
       },
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
@@ -49,14 +48,13 @@ export async function DELETE(request) {
       return Response.json({ error: "Authentication required." }, { status: 401 });
     }
 
-    const redisCfg = getUpstashConfig(process.env);
-    if (!redisCfg.configured) {
+    if (!isMongoConfigured(process.env)) {
       return Response.json({ ok: true, storageMode: "unconfigured" }, { status: 200 });
     }
 
-    await redisClearVisitors(process.env);
+    await mongoClearVisitors(process.env);
     return Response.json(
-      { ok: true, storageMode: "redis" },
+      { ok: true, storageMode: "mongodb" },
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
   } catch (err) {
