@@ -1,7 +1,7 @@
 import { MongoClient } from "mongodb";
 
 export function getMongoConfig(env = process.env) {
-  const uri = (env.MONGODB_URI || env.MONGO_URI || "").trim();
+  const uri = (env.MONGODB_URI || env.MONGO_URI || "").trim().replace(/^["']|["']$/g, "");
   const explicitDb = (env.MONGODB_DB || env.MONGO_DB || "").trim();
   return {
     uri,
@@ -25,6 +25,23 @@ export function isMongoConfigured(env = process.env) {
   return getMongoConfig(env).configured;
 }
 
+export function logMongoError(context, err) {
+  const name = err?.name || "Error";
+  const message = err?.message || String(err);
+  const code = err?.code || "";
+  let hint = "Check MONGODB_URI and Vercel server logs.";
+
+  if (/auth|AuthenticationFailed|bad auth/i.test(message) || code === 8000 || code === 18) {
+    hint = "MongoDB authentication failed — double-check username/password and URL-encode special characters.";
+  } else if (/ENOTFOUND|querySrv|EAI_AGAIN/i.test(message)) {
+    hint = "MongoDB DNS lookup failed — double-check the cluster hostname in MONGODB_URI.";
+  } else if (/ServerSelection|timed out|SSL|TLS|ECONNREFUSED|whitelist/i.test(name + " " + message)) {
+    hint = "MongoDB connection blocked or timed out — ensure Atlas Network Access allows 0.0.0.0/0.";
+  }
+
+  console.error(`[MongoDB] ${context}: ${name} (${code || "no-code"}) - ${message} | Hint: ${hint}`);
+}
+
 const GLOBAL_KEY = "__hfaMongoClientPromise";
 const GLOBAL_URI_KEY = "__hfaMongoClientUri";
 
@@ -39,9 +56,9 @@ export async function getMongoDb(env = process.env) {
     const client = new MongoClient(cfg.uri, {
       maxPoolSize: 5,
       minPoolSize: 0,
-      serverSelectionTimeoutMS: 5000,
-      connectTimeoutMS: 5000,
-      socketTimeoutMS: 10000,
+      serverSelectionTimeoutMS: 10000,
+      connectTimeoutMS: 10000,
+      socketTimeoutMS: 15000,
     });
     globalThis[GLOBAL_URI_KEY] = cfg.uri;
     globalThis[GLOBAL_KEY] = client.connect().catch((err) => {

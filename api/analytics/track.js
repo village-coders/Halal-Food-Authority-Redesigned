@@ -1,5 +1,5 @@
 import { isSameOrigin } from "../../server/auth.js";
-import { isMongoConfigured } from "../../server/mongo.js";
+import { isMongoConfigured, logMongoError } from "../../server/mongo.js";
 import {
   checkTrackRateLimit,
   getVisitorIp,
@@ -52,7 +52,7 @@ export async function POST(request) {
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
   } catch (err) {
-    console.error("Analytics track error:", err);
-    return Response.json({ ok: false }, { status: 500 });
+    logMongoError("Analytics track POST", err);
+    return Response.json({ ok: false }, { status: 503 });
   }
 }

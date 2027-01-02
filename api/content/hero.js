@@ -1,6 +1,6 @@
 import { getSessionFromHeaders, isSameOrigin } from "../../server/auth.js";
+import { isMongoConfigured, logMongoError } from "../../server/mongo.js";
 import {
-  isMongoConfigured,
   mongoGetHero,
   mongoSetHero,
   translateHeroWithGemini,
@@ -22,7 +22,7 @@ export async function GET() {
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
   } catch (err) {
-    console.error("Hero content GET error:", err);
+    logMongoError("Hero content GET", err);
     return Response.json(
       { data: null, storageMode: "default" },
       { status: 200, headers: { "Cache-Control": "no-store" } }
@@ -82,7 +82,7 @@ export async function PUT(request) {
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
   } catch (err) {
-    console.error("Hero content PUT error:", err);
+    logMongoError("Hero content PUT", err);
     return Response.json({ error: "Failed to save hero content." }, { status: 500 });
   }
 }

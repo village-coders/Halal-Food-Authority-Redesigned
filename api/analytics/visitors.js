@@ -1,5 +1,5 @@
 import { getSessionFromHeaders, isSameOrigin } from "../../server/auth.js";
-import { isMongoConfigured } from "../../server/mongo.js";
+import { isMongoConfigured, logMongoError } from "../../server/mongo.js";
 import {
   buildVisitorSummary,
   mongoClearVisitors,
@@ -32,8 +32,11 @@ export async function GET(request) {
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
   } catch (err) {
-    console.error("Analytics visitors GET error:", err);
-    return Response.json({ error: "Failed to load visitor analytics." }, { status: 500 });
+    logMongoError("Analytics visitors GET", err);
+    return Response.json(
+      { error: "Unable to load visitor activity right now." },
+      { status: 503, headers: { "Cache-Control": "no-store" } }
+    );
   }
 }
 
@@ -58,7 +61,10 @@ export async function DELETE(request) {
       { status: 200, headers: { "Cache-Control": "no-store" } }
     );
   } catch (err) {
-    console.error("Analytics visitors DELETE error:", err);
-    return Response.json({ error: "Failed to clear visitor log." }, { status: 500 });
+    logMongoError("Analytics visitors DELETE", err);
+    return Response.json(
+      { error: "Failed to clear visitor log." },
+      { status: 503, headers: { "Cache-Control": "no-store" } }
+    );
   }
 }
